@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800&family=Poppins:wght@700;800;900&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="assets/js/lip_sync_data.js"></script>
+    <script src="assets/js/blindness_lib.js"></script>
+    <script src="assets/js/sc1_hook.js"></script>
+    <script src="assets/js/sc2_setup.js"></script>
+    <script src="assets/js/sc3_pass_test.js"></script>
+    <script src="assets/js/sc4_reveal_replay.js"></script>
+    <script src="assets/js/sc5_science_cta.js"></script>
+    <script src="assets/js/captions_track.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #0E5A58;
+        font-family: 'Poppins', 'Inter', sans-serif;
+      }
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+      }
+      .clip {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="43.00"
+      data-width="1080"
+      data-height="1920"
+    >
+      <!-- Track 1: Visual Scenes -->
+      <div id="sc1_hook"          class="clip" data-composition-id="sc1_hook"          data-start="0.00"  data-duration="3.75"  data-track-index="1" data-track-kind="graphics"></div>
+      <div id="sc2_setup"         class="clip" data-composition-id="sc2_setup"         data-start="3.75"  data-duration="8.25"  data-track-index="1" data-track-kind="graphics"></div>
+      <div id="sc3_pass_test"     class="clip" data-composition-id="sc3_pass_test"     data-start="12.00" data-duration="9.40"  data-track-index="1" data-track-kind="graphics"></div>
+      <div id="sc4_reveal_replay" class="clip" data-composition-id="sc4_reveal_replay" data-start="21.40" data-duration="7.40"  data-track-index="1" data-track-kind="graphics"></div>
+      <div id="sc5_science_cta"   class="clip" data-composition-id="sc5_science_cta"   data-start="28.80" data-duration="14.20" data-track-index="1" data-track-kind="graphics"></div>
+
+      <!-- Track 2: Captions -->
+      <div id="captions_track"    class="clip" data-composition-id="captions_track"    data-start="0.00"  data-duration="43.00" data-track-index="2" data-track-kind="captions"></div>
+
+      <!-- Track 3: Voiceover -->
+      <audio id="vo_1" src="assets/voice/v01_hook.wav"   data-start="0.10"  data-duration="3.48"  data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_2" src="assets/voice/v02_setup.wav"  data-start="3.90"  data-duration="8.02"  data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_3" src="assets/voice/v03_ready.wav"  data-start="12.15" data-duration="1.34"  data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_4" src="assets/voice/v04_ask.wav"    data-start="21.55" data-duration="7.16"  data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_5" src="assets/voice/v05_reveal.wav" data-start="28.95" data-duration="10.91" data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_6" src="assets/voice/v06_cta.wav"    data-start="40.00" data-duration="2.79"  data-track-index="3" data-has-audio="true"></audio>
+
+      <!-- Track 4: Ball-Pass Pops & Reveal SFX -->
+      <audio id="sfx_p1"   src="assets/sfx/pop.mp3"           data-start="14.55" data-duration="0.35" data-track-index="4" data-has-audio="true" data-volume="0.45"></audio>
+      <audio id="sfx_p2"   src="assets/sfx/pop.mp3"           data-start="15.65" data-duration="0.35" data-track-index="4" data-has-audio="true" data-volume="0.45"></audio>
+      <audio id="sfx_p3"   src="assets/sfx/pop.mp3"           data-start="16.95" data-duration="0.35" data-track-index="4" data-has-audio="true" data-volume="0.45"></audio>
+      <audio id="sfx_p4"   src="assets/sfx/pop.mp3"           data-start="18.25" data-duration="0.35" data-track-index="4" data-has-audio="true" data-volume="0.45"></audio>
+      <audio id="sfx_p5"   src="assets/sfx/pop.mp3"           data-start="19.35" data-duration="0.35" data-track-index="4" data-has-audio="true" data-volume="0.45"></audio>
+      <audio id="sfx_p6"   src="assets/sfx/pop.mp3"           data-start="20.45" data-duration="0.35" data-track-index="4" data-has-audio="true" data-volume="0.45"></audio>
+      <audio id="sfx_spot" src="assets/sfx/impact-bass-1.mp3" data-start="23.00" data-duration="0.80" data-track-index="4" data-has-audio="true" data-volume="0.45"></audio>
+      <audio id="sfx_rev"  src="assets/sfx/chime.mp3"         data-start="28.90" data-duration="0.90" data-track-index="4" data-has-audio="true" data-volume="0.40"></audio>
+      <audio id="sfx_cta"  src="assets/sfx/sparkle.mp3"       data-start="40.00" data-duration="0.90" data-track-index="4" data-has-audio="true" data-volume="0.40"></audio>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      registerBlindSc1(document.getElementById("sc1_hook"));
+      registerBlindSc2(document.getElementById("sc2_setup"));
+      registerBlindSc3(document.getElementById("sc3_pass_test"));
+      registerBlindSc4(document.getElementById("sc4_reveal_replay"));
+      registerBlindSc5(document.getElementById("sc5_science_cta"));
+      registerBlindCaptions(document.getElementById("captions_track"));
+    </script>
+  </body>
+</html>
+

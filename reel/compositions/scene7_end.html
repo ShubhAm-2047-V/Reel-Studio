@@ -1,0 +1,69 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #FFD166;
+      font-family: "Poppins", "Noto Sans", sans-serif;
+    }
+    .burst {
+      position: absolute;
+      inset: 0;
+      background: repeating-conic-gradient(from 0deg at 540px 760px, #FFD166 0deg 15deg, #FF9F1C 15deg 30deg);
+    }
+    .stamp-box {
+      position: absolute;
+      left: 120px;
+      top: 500px;
+      width: 760px;
+      background: #FFFFFF;
+      border: 10px solid #1A1A2E;
+      border-radius: 36px;
+      padding: 46px 34px;
+      box-shadow: 16px 16px 0 #1A1A2E;
+      text-align: center;
+      box-sizing: border-box;
+    }
+    .stamp-label {
+      font-size: 38px;
+      font-weight: 900;
+      color: #0E7C73;
+      letter-spacing: 1px;
+      margin-bottom: 16px;
+    }
+    .stamp-main {
+      font-size: 68px;
+      font-weight: 900;
+      color: #FF3B30;
+      line-height: 1.1;
+    }
+    .stamp-sub {
+      margin-top: 22px;
+      font-size: 38px;
+      font-weight: 800;
+      color: #1A1A2E;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene7_end" data-width="1080" data-height="1920">
+    <div class="burst"></div>
+    <div id="s7-stamp" class="stamp-box clip" data-start="0" data-duration="2.4">
+      <div class="stamp-label">दोस्त का गणित</div>
+      <div class="stamp-main">“5 मिनट”<br/>= 45 मिनट</div>
+      <div class="stamp-sub">उस दोस्त को टैग करो 👇</div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#s7-stamp",
+      { scale: 2.2, rotation: -12, opacity: 0 },
+      { scale: 1, rotation: -2, opacity: 1, duration: 0.28, ease: "back.out(1.6)" },
+      0.05
+    );
+
+    window.__timelines["scene7_end"] = tl;
+  </script>
+</template>

@@ -1,0 +1,83 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: visible;
+      pointer-events: none;
+      font-family: "Poppins", "Noto Sans", sans-serif;
+    }
+    .cap-group {
+      position: absolute;
+      left: 120px;
+      top: 1050px;
+      width: 650px;
+      padding: 0 10px;
+      box-sizing: border-box;
+      text-align: center;
+      opacity: 0;
+      visibility: hidden;
+      overflow: visible;
+    }
+    .cap-pill {
+      display: inline-block;
+      padding: 14px 26px;
+      border-radius: 22px;
+      border: 6px solid #1E293B;
+      box-shadow: 8px 8px 0 #1E293B;
+      font-size: 42px;
+      font-weight: 900;
+      line-height: 1.2;
+      color: #1E293B;
+    }
+    .cap-rohan .cap-pill { background: #A3E635; }
+    .cap-aarav .cap-pill { background: #FACC15; }
+  </style>
+
+  <div id="root" data-composition-id="sc_captions" data-width="1080" data-height="1920">
+    <!-- Line 1 Rohan: 0.25 -> 3.66 -->
+    <div id="c1" class="cap-group cap-rohan clip" data-start="0.25" data-duration="1.85"><span class="cap-pill">भाई, मैप्स 10 मिनट दिखा रहा है!</span></div>
+    <div id="c2" class="cap-group cap-rohan clip" data-start="2.10" data-duration="1.56"><span class="cap-pill">सीधा चल ना!</span></div>
+
+    <!-- Line 2 Aarav: 4.10 -> 8.11 -->
+    <div id="c3" class="cap-group cap-aarav clip" data-start="4.10" data-duration="1.80"><span class="cap-pill">अरे मैप्स-वैप्स छोड़!</span></div>
+    <div id="c4" class="cap-group cap-aarav clip" data-start="5.90" data-duration="2.21"><span class="cap-pill">भाई को देसी शॉर्टकट पता है!</span></div>
+
+    <!-- Line 3 Rohan: 8.50 -> 12.40 -->
+    <div id="c5" class="cap-group cap-rohan clip" data-start="8.50" data-duration="1.80"><span class="cap-pill">अबे ये कौन सा हाईवे है?!</span></div>
+    <div id="c6" class="cap-group cap-rohan clip" data-start="10.30" data-duration="2.10"><span class="cap-pill">यहाँ गायों का ट्रैफ़िक जाम है!</span></div>
+
+    <!-- Line 4 Aarav: 12.65 -> 16.26 -->
+    <div id="c7" class="cap-group cap-aarav clip" data-start="12.65" data-duration="1.65"><span class="cap-pill">अरे टेंशन मत ले…</span></div>
+    <div id="c8" class="cap-group cap-aarav clip" data-start="14.30" data-duration="1.96"><span class="cap-pill">2 मिनट में निकल जाएंगे!</span></div>
+
+    <!-- Line 5 Rohan: 16.75 -> 19.74 -->
+    <div id="c9" class="cap-group cap-rohan clip" data-start="16.75" data-duration="1.45"><span class="cap-pill">भाई आगे दीवार है!</span></div>
+    <div id="c10" class="cap-group cap-rohan clip" data-start="18.20" data-duration="1.54"><span class="cap-pill">अब क्या गाड़ी उड़ाएगा?!</span></div>
+
+    <!-- Line 6 Aarav: 19.95 -> 22.75 -->
+    <div id="c11" class="cap-group cap-aarav clip" data-start="19.95" data-duration="2.80"><span class="cap-pill">रुक जा… मैप्स कन्फ़्यूज़ हो गया!</span></div>
+
+    <!-- Line 7 Rohan: 23.20 -> 26.96 -->
+    <div id="c12" class="cap-group cap-rohan clip" data-start="23.20" data-duration="1.80"><span class="cap-pill">10 मिनट का रास्ता</span></div>
+    <div id="c13" class="cap-group cap-rohan clip" data-start="25.00" data-duration="1.96"><span class="cap-pill">सवा 2 घंटे का कर दिया!</span></div>
+
+    <!-- Line 8 Aarav: 27.30 -> 29.24 -->
+    <div id="c14" class="cap-group cap-aarav clip" data-start="27.30" data-duration="1.94"><span class="cap-pill">पर देख, सीनरी कितनी मस्त है!</span></div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    document.querySelectorAll(".cap-group").forEach((el) => {
+      const start = parseFloat(el.dataset.start);
+      const dur = parseFloat(el.dataset.duration);
+      const end = start + dur;
+      tl.set(el, { visibility: "visible" }, start);
+      tl.fromTo(el, { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(1.6)" }, start);
+      tl.to(el, { opacity: 0, duration: 0.10, ease: "power2.in" }, end - 0.10);
+      tl.set(el, { opacity: 0, visibility: "hidden" }, end);
+    });
+    window.__timelines["sc_captions"] = tl;
+  </script>
+</template>
+

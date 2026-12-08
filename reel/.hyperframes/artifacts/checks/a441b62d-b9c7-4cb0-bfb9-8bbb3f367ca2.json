@@ -1,0 +1,2367 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "gsap_tween_tail",
+        "severity": "warning",
+        "message": "In timeline \"sc3_challenge\", a tween on y of g.brows ends at 0.550 s, 0.200 s after a later tween on y ends at 0.350 s. For that tail the earlier tween takes y back and leaves its own end value on screen, so the later tween's end never shows. End the earlier tween by 0.210 s, or add overwrite: \"auto\" to the later tween.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "80.80",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0.3500000000000014
+      }
+    ]
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 24,
+    "infoCount": 20,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 13.467,
+        "selector": "#sc2_pip > div:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 759,
+          "top": 140.5,
+          "right": 1063,
+          "bottom": 729.5,
+          "width": 304,
+          "height": 589
+        },
+        "containerSelector": "#sc2_pip",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 798,
+          "top": 145,
+          "right": 1008,
+          "bottom": 355,
+          "width": 210,
+          "height": 210
+        },
+        "overflow": {
+          "left": 39,
+          "right": 55,
+          "top": 4.5,
+          "bottom": 374.5
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 759,
+          "y": 140.5,
+          "width": 304,
+          "height": 589
+        },
+        "firstSeen": 13.467,
+        "lastSeen": 31.422,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          13.467,
+          22.444,
+          31.422
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 40.4,
+        "selector": "#sc4_pip > div:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 759,
+          "top": 140.5,
+          "right": 1063,
+          "bottom": 729.5,
+          "width": 304,
+          "height": 589
+        },
+        "containerSelector": "#sc4_pip",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 798,
+          "top": 145,
+          "right": 1008,
+          "bottom": 355,
+          "width": 210,
+          "height": 210
+        },
+        "overflow": {
+          "left": 39,
+          "right": 55,
+          "top": 4.5,
+          "bottom": 374.5
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 759,
+          "y": 140.5,
+          "width": 304,
+          "height": 589
+        },
+        "firstSeen": 40.4,
+        "lastSeen": 49.378,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          40.4,
+          49.378
+        ]
+      },
+      {
+        "selector": "#sc1_bg > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -105.55,
+          "y": -558,
+          "width": 481.6,
+          "height": 83.85
+        },
+        "time": 4.489,
+        "rect": {
+          "left": -105.55,
+          "top": -558,
+          "right": 376.05,
+          "bottom": -474.15,
+          "width": 481.6,
+          "height": 83.85
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "SPICE HUB CAFE",
+        "message": "<text> \"SPICE HUB CAFE\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4.489,
+        "lastSeen": 4.489,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.489
+        ]
+      },
+      {
+        "selector": "#sc1_bg > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -195.85,
+          "y": -416.1,
+          "width": 654.81,
+          "height": 55.9
+        },
+        "time": 4.489,
+        "rect": {
+          "left": -195.85,
+          "top": -416.1,
+          "right": 458.96,
+          "bottom": -360.2,
+          "width": 654.81,
+          "height": 55.9
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "PASTA ALFREDO ........ ₹340",
+        "message": "<text> \"PASTA ALFREDO ........ ₹340\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4.489,
+        "lastSeen": 4.489,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.489
+        ]
+      },
+      {
+        "selector": "#sc1_bg > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -195.85,
+          "y": -330.1,
+          "width": 660.22,
+          "height": 55.9
+        },
+        "time": 4.489,
+        "rect": {
+          "left": -195.85,
+          "top": -330.1,
+          "right": 464.37,
+          "bottom": -274.2,
+          "width": 660.22,
+          "height": 55.9
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "FARMHOUSE PIZZA .... ₹400",
+        "message": "<text> \"FARMHOUSE PIZZA .... ₹400\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4.489,
+        "lastSeen": 4.489,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.489
+        ]
+      },
+      {
+        "selector": "#sc1_bg > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -195.85,
+          "y": -244.1,
+          "width": 648.53,
+          "height": 55.9
+        },
+        "time": 4.489,
+        "rect": {
+          "left": -195.85,
+          "top": -244.1,
+          "right": 452.68,
+          "bottom": -188.2,
+          "width": 648.53,
+          "height": 55.9
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "COLD COFFEE ............ ₹160",
+        "message": "<text> \"COLD COFFEE ............ ₹160\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4.489,
+        "lastSeen": 4.489,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.489
+        ]
+      },
+      {
+        "selector": "#sc1_bg > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(5)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -157.67,
+          "y": -160.25,
+          "width": 585.84,
+          "height": 43
+        },
+        "time": 4.489,
+        "rect": {
+          "left": -157.67,
+          "top": -160.25,
+          "right": 428.17,
+          "bottom": -117.25,
+          "width": 585.84,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "*ALL PRICES INCLUSIVE OF TAXES",
+        "message": "<text> \"*ALL PRICES INCLUSIVE OF TAXES\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4.489,
+        "lastSeen": 4.489,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.489
+        ]
+      },
+      {
+        "selector": "#sc1_camera > div:nth-of-type(3) > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 946.79,
+          "y": 678.25,
+          "width": 462.42,
+          "height": 75.25
+        },
+        "time": 4.489,
+        "rect": {
+          "left": 946.79,
+          "top": 678.25,
+          "right": 1409.21,
+          "bottom": 753.5,
+          "width": 462.42,
+          "height": 75.25
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "SERVICE CHARGE",
+        "message": "<text> \"SERVICE CHARGE\" is outside the safe area: TikTok (right edge), Instagram Reels (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4.489,
+        "lastSeen": 4.489,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.489
+        ]
+      },
+      {
+        "selector": "#sc1_camera > div:nth-of-type(3) > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 944.54,
+          "y": 751.35,
+          "width": 466.92,
+          "height": 113.95
+        },
+        "time": 4.489,
+        "rect": {
+          "left": 944.54,
+          "top": 751.35,
+          "right": 1411.46,
+          "bottom": 865.3,
+          "width": 466.92,
+          "height": 113.95
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "20% EXTRA",
+        "message": "<text> \"20% EXTRA\" is outside the safe area: TikTok (right edge), Instagram Reels (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4.489,
+        "lastSeen": 4.489,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.489
+        ]
+      },
+      {
+        "selector": "#sc1_camera > div:nth-of-type(3) > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1016.5,
+          "y": 882.5,
+          "width": 323,
+          "height": 60.2
+        },
+        "time": 4.489,
+        "rect": {
+          "left": 1016.5,
+          "top": 882.5,
+          "right": 1339.5,
+          "bottom": 942.7,
+          "width": 323,
+          "height": 60.2
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "COMPULSORY!",
+        "message": "<text> \"COMPULSORY!\" is outside the safe area: TikTok (right edge), Instagram Reels (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4.489,
+        "lastSeen": 4.489,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.489
+        ]
+      },
+      {
+        "selector": "#cap_box",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 135.5,
+          "y": 1430,
+          "width": 734.98,
+          "height": 56
+        },
+        "time": 4.489,
+        "rect": {
+          "left": 135.5,
+          "top": 1430,
+          "right": 870.48,
+          "bottom": 1486,
+          "width": 734.98,
+          "height": 56
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ye kis baat ka? ₹180 Service Charge",
+        "message": "<div> \"ye kis baat ka? ₹180 Service Charge\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4.489,
+        "lastSeen": 76.311,
+        "occurrences": 8,
+        "heldMs": 0,
+        "times": [
+          4.489,
+          13.467,
+          22.444,
+          31.422,
+          49.378,
+          58.356,
+          67.333,
+          76.311
+        ]
+      },
+      {
+        "selector": "#chk3 > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 941.66,
+          "y": 703,
+          "width": 24.67,
+          "height": 39
+        },
+        "time": 22.444,
+        "rect": {
+          "left": 941.66,
+          "top": 703,
+          "right": 966.33,
+          "bottom": 742,
+          "width": 24.67,
+          "height": 39
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "✓",
+        "message": "<span> \"✓\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 22.444,
+        "lastSeen": 31.422,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          22.444,
+          31.422
+        ]
+      },
+      {
+        "selector": "#chk2 > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 941.66,
+          "y": 829,
+          "width": 24.67,
+          "height": 39
+        },
+        "time": 22.444,
+        "rect": {
+          "left": 941.66,
+          "top": 829,
+          "right": 966.33,
+          "bottom": 868,
+          "width": 24.67,
+          "height": 39
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "✓",
+        "message": "<span> \"✓\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 22.444,
+        "lastSeen": 31.422,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          22.444,
+          31.422
+        ]
+      },
+      {
+        "selector": "#chk1 > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 941.66,
+          "y": 955,
+          "width": 24.67,
+          "height": 39
+        },
+        "time": 22.444,
+        "rect": {
+          "left": 941.66,
+          "top": 955,
+          "right": 966.33,
+          "bottom": 994,
+          "width": 24.67,
+          "height": 39
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "✓",
+        "message": "<span> \"✓\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 22.444,
+        "lastSeen": 31.422,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          22.444,
+          31.422
+        ]
+      },
+      {
+        "selector": "#chk4 > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 941.66,
+          "y": 577,
+          "width": 24.67,
+          "height": 39
+        },
+        "time": 31.422,
+        "rect": {
+          "left": 941.66,
+          "top": 577,
+          "right": 966.33,
+          "bottom": 616,
+          "width": 24.67,
+          "height": 39
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "✓",
+        "message": "<span> \"✓\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 31.422,
+        "lastSeen": 31.422,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          31.422
+        ]
+      },
+      {
+        "selector": "#sc2_sum_pill",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 284.02,
+          "y": 1100,
+          "width": 511.96,
+          "height": 51
+        },
+        "time": 31.422,
+        "rect": {
+          "left": 284.02,
+          "top": 1100,
+          "right": 795.98,
+          "bottom": 1151,
+          "width": 511.96,
+          "height": 51
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "SAB MENU PRICE KE ANDAR!",
+        "message": "<div> \"SAB MENU PRICE KE ANDAR!\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 31.422,
+        "lastSeen": 31.422,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          31.422
+        ]
+      },
+      {
+        "selector": "#sc5_cam > div:nth-of-type(3) > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 652.46,
+          "y": 915,
+          "width": 215.08,
+          "height": 35
+        },
+        "time": 58.356,
+        "rect": {
+          "left": 652.46,
+          "top": 915,
+          "right": 867.54,
+          "bottom": 950,
+          "width": 215.08,
+          "height": 35
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "SERVICE CHARGE",
+        "message": "<text> \"SERVICE CHARGE\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 58.356,
+        "lastSeen": 58.356,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          58.356
+        ]
+      },
+      {
+        "selector": "#sc5_cam > div:nth-of-type(3) > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 651.41,
+          "y": 949,
+          "width": 217.18,
+          "height": 53
+        },
+        "time": 58.356,
+        "rect": {
+          "left": 651.41,
+          "top": 949,
+          "right": 868.59,
+          "bottom": 1002,
+          "width": 217.18,
+          "height": 53
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "20% EXTRA",
+        "message": "<text> \"20% EXTRA\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 58.356,
+        "lastSeen": 58.356,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          58.356
+        ]
+      },
+      {
+        "selector": "#sc5_cam > div:nth-of-type(3) > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 684.88,
+          "y": 1010,
+          "width": 150.24,
+          "height": 28
+        },
+        "time": 58.356,
+        "rect": {
+          "left": 684.88,
+          "top": 1010,
+          "right": 835.12,
+          "bottom": 1038,
+          "width": 150.24,
+          "height": 28
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "COMPULSORY!",
+        "message": "<text> \"COMPULSORY!\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 58.356,
+        "lastSeen": 58.356,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          58.356
+        ]
+      },
+      {
+        "selector": "#sc5_cam > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -256.65,
+          "y": 147,
+          "width": 324.8,
+          "height": 56.55
+        },
+        "time": 67.333,
+        "rect": {
+          "left": -256.65,
+          "top": 147,
+          "right": 68.15,
+          "bottom": 203.55,
+          "width": 324.8,
+          "height": 56.55
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "SPICE HUB CAFE",
+        "message": "<text> \"SPICE HUB CAFE\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 67.333,
+        "lastSeen": 67.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          67.333
+        ]
+      },
+      {
+        "selector": "#sc5_cam > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -317.55,
+          "y": 242.7,
+          "width": 441.62,
+          "height": 37.7
+        },
+        "time": 67.333,
+        "rect": {
+          "left": -317.55,
+          "top": 242.7,
+          "right": 124.07,
+          "bottom": 280.4,
+          "width": 441.62,
+          "height": 37.7
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "PASTA ALFREDO ........ ₹340",
+        "message": "<text> \"PASTA ALFREDO ........ ₹340\" is outside the safe area: TikTok (left edge), Instagram Reels (left and top edges), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 67.333,
+        "lastSeen": 67.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          67.333
+        ]
+      },
+      {
+        "selector": "#sc5_cam > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -317.55,
+          "y": 300.7,
+          "width": 445.26,
+          "height": 37.7
+        },
+        "time": 67.333,
+        "rect": {
+          "left": -317.55,
+          "top": 300.7,
+          "right": 127.71,
+          "bottom": 338.4,
+          "width": 445.26,
+          "height": 37.7
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "FARMHOUSE PIZZA .... ₹400",
+        "message": "<text> \"FARMHOUSE PIZZA .... ₹400\" is outside the safe area: TikTok (left edge), Instagram Reels (left edge), YouTube Shorts (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 67.333,
+        "lastSeen": 67.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          67.333
+        ]
+      },
+      {
+        "selector": "#sc5_cam > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -317.55,
+          "y": 358.7,
+          "width": 437.38,
+          "height": 37.7
+        },
+        "time": 67.333,
+        "rect": {
+          "left": -317.55,
+          "top": 358.7,
+          "right": 119.83,
+          "bottom": 396.4,
+          "width": 437.38,
+          "height": 37.7
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "COLD COFFEE ............ ₹160",
+        "message": "<text> \"COLD COFFEE ............ ₹160\" is outside the safe area: TikTok (left edge), Instagram Reels (left edge), YouTube Shorts (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 67.333,
+        "lastSeen": 67.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          67.333
+        ]
+      },
+      {
+        "selector": "#sc5_cam > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(5)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -291.8,
+          "y": 415.25,
+          "width": 395.1,
+          "height": 29
+        },
+        "time": 67.333,
+        "rect": {
+          "left": -291.8,
+          "top": 415.25,
+          "right": 103.3,
+          "bottom": 444.25,
+          "width": 395.1,
+          "height": 29
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "*ALL PRICES INCLUSIVE OF TAXES",
+        "message": "<text> \"*ALL PRICES INCLUSIVE OF TAXES\" is outside the safe area: TikTok (left edge), Instagram Reels (left edge), YouTube Shorts (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 67.333,
+        "lastSeen": 67.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          67.333
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 4.489,
+        "selector": "#sc1_bg > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -105.55,
+          "top": -558,
+          "right": 376.05,
+          "bottom": -474.15,
+          "width": 481.6,
+          "height": 83.85
+        },
+        "containerSelector": "#root",
+        "text": "SPICE HUB CAFE",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 105.55,
+          "top": 558
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -105.55,
+          "y": -558,
+          "width": 481.6,
+          "height": 83.85
+        },
+        "firstSeen": 4.489,
+        "lastSeen": 4.489,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.489
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 4.489,
+        "selector": "#sc1_bg > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(2)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -195.85,
+          "top": -416.1,
+          "right": 458.96,
+          "bottom": -360.2,
+          "width": 654.81,
+          "height": 55.9
+        },
+        "containerSelector": "#root",
+        "text": "PASTA ALFREDO ........ ₹340",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 195.85,
+          "top": 416.1
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -195.85,
+          "y": -416.1,
+          "width": 654.81,
+          "height": 55.9
+        },
+        "firstSeen": 4.489,
+        "lastSeen": 4.489,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.489
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 4.489,
+        "selector": "#sc1_bg > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(3)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -195.85,
+          "top": -330.1,
+          "right": 464.37,
+          "bottom": -274.2,
+          "width": 660.22,
+          "height": 55.9
+        },
+        "containerSelector": "#root",
+        "text": "FARMHOUSE PIZZA .... ₹400",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 195.85,
+          "top": 330.1
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -195.85,
+          "y": -330.1,
+          "width": 660.22,
+          "height": 55.9
+        },
+        "firstSeen": 4.489,
+        "lastSeen": 4.489,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.489
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 4.489,
+        "selector": "#sc1_bg > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(4)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -195.85,
+          "top": -244.1,
+          "right": 452.68,
+          "bottom": -188.2,
+          "width": 648.53,
+          "height": 55.9
+        },
+        "containerSelector": "#root",
+        "text": "COLD COFFEE ............ ₹160",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 195.85,
+          "top": 244.1
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -195.85,
+          "y": -244.1,
+          "width": 648.53,
+          "height": 55.9
+        },
+        "firstSeen": 4.489,
+        "lastSeen": 4.489,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.489
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 4.489,
+        "selector": "#sc1_bg > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(5)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -157.67,
+          "top": -160.25,
+          "right": 428.17,
+          "bottom": -117.25,
+          "width": 585.84,
+          "height": 43
+        },
+        "containerSelector": "#root",
+        "text": "*ALL PRICES INCLUSIVE OF TAXES",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 157.67,
+          "top": 160.25
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -157.67,
+          "y": -160.25,
+          "width": 585.84,
+          "height": 43
+        },
+        "firstSeen": 4.489,
+        "lastSeen": 4.489,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.489
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 4.489,
+        "selector": "#sc1_camera > div:nth-of-type(3) > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 946.79,
+          "top": 678.25,
+          "right": 1409.21,
+          "bottom": 753.5,
+          "width": 462.42,
+          "height": 75.25
+        },
+        "containerSelector": "#root",
+        "text": "SERVICE CHARGE",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 329.21
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 946.79,
+          "y": 678.25,
+          "width": 462.42,
+          "height": 75.25
+        },
+        "firstSeen": 4.489,
+        "lastSeen": 4.489,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.489
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 4.489,
+        "selector": "#sc1_camera > div:nth-of-type(3) > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(2)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 944.54,
+          "top": 751.35,
+          "right": 1411.46,
+          "bottom": 865.3,
+          "width": 466.92,
+          "height": 113.95
+        },
+        "containerSelector": "#root",
+        "text": "20% EXTRA",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 331.46
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 944.54,
+          "y": 751.35,
+          "width": 466.92,
+          "height": 113.95
+        },
+        "firstSeen": 4.489,
+        "lastSeen": 4.489,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.489
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 4.489,
+        "selector": "#sc1_camera > div:nth-of-type(3) > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(3)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 1016.5,
+          "top": 882.5,
+          "right": 1339.5,
+          "bottom": 942.7,
+          "width": 323,
+          "height": 60.2
+        },
+        "containerSelector": "#root",
+        "text": "COMPULSORY!",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 259.5
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1016.5,
+          "y": 882.5,
+          "width": 323,
+          "height": 60.2
+        },
+        "firstSeen": 4.489,
+        "lastSeen": 4.489,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.489
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 4.489,
+        "selector": "#sc1_table > svg:nth-of-type(1) > rect:nth-of-type(3)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -193.7,
+          "top": 1091.05,
+          "right": -94.8,
+          "bottom": 1215.75,
+          "width": 98.9,
+          "height": 124.7
+        },
+        "containerSelector": "#sc1_table > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -370,
+          "top": 1172.75,
+          "right": 662,
+          "bottom": 1731.75,
+          "width": 1032,
+          "height": 559
+        },
+        "overflow": {
+          "top": 81.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -193.7,
+          "y": 1091.05,
+          "width": 98.9,
+          "height": 124.7
+        },
+        "firstSeen": 4.489,
+        "lastSeen": 4.489,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.489
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 4.489,
+        "selector": "#sc1_table > svg:nth-of-type(1) > rect:nth-of-type(4)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -185.1,
+          "top": 1065.25,
+          "right": -103.4,
+          "bottom": 1099.65,
+          "width": 81.7,
+          "height": 34.4
+        },
+        "containerSelector": "#sc1_table > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -370,
+          "top": 1172.75,
+          "right": 662,
+          "bottom": 1731.75,
+          "width": 1032,
+          "height": 559
+        },
+        "overflow": {
+          "top": 107.5
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -185.1,
+          "y": 1065.25,
+          "width": 81.7,
+          "height": 34.4
+        },
+        "firstSeen": 4.489,
+        "lastSeen": 4.489,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.489
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 4.489,
+        "selector": "#sc1_table > svg:nth-of-type(1) > line:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -146.4,
+          "top": 1017.95,
+          "right": -124.9,
+          "bottom": 1108.25,
+          "width": 21.5,
+          "height": 90.3
+        },
+        "containerSelector": "#sc1_table > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -370,
+          "top": 1172.75,
+          "right": 662,
+          "bottom": 1731.75,
+          "width": 1032,
+          "height": 559
+        },
+        "overflow": {
+          "top": 154.8
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -146.4,
+          "y": 1017.95,
+          "width": 21.5,
+          "height": 90.3
+        },
+        "firstSeen": 4.489,
+        "lastSeen": 4.489,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.489
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 4.489,
+        "selector": "#sc1_camera",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": -456,
+          "top": -1289,
+          "right": 1866,
+          "bottom": 2839,
+          "width": 2322,
+          "height": 4128
+        },
+        "containerSelector": "#sc1_cafe_hook",
+        "text": "SPICE HUB CAFE PASTA ALFREDO ........ ₹340 FARMHOUSE PIZZA .... ₹400 COLD COFFEE ............ ₹160 *ALL PRICES INCLUSIVE OF TAXES SERVICE CHARGE 20% EXTRA COMPULSORY! SPICE HUB CAFE Food + Tax ₹900 Service Chg 20% +₹180 TOTAL ₹1,080",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -456,
+          "y": -1289,
+          "width": 2322,
+          "height": 4128
+        },
+        "firstSeen": 4.489,
+        "lastSeen": 4.489,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.489
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 31.422,
+        "selector": "#seg2",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 143.22,
+          "top": 770,
+          "right": 278.78,
+          "bottom": 803,
+          "width": 135.56,
+          "height": 33
+        },
+        "containerSelector": "#sc2_stamp",
+        "text": "AC & LIGHT",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 143.22,
+          "y": 770,
+          "width": 135.56,
+          "height": 33
+        },
+        "firstSeen": 31.422,
+        "lastSeen": 31.422,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          31.422
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 31.422,
+        "selector": "#chk3 > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 407,
+          "top": 701,
+          "right": 588.45,
+          "bottom": 744,
+          "width": 181.45,
+          "height": 43
+        },
+        "containerSelector": "#sc2_stamp",
+        "text": "Staff Salary",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 407,
+          "y": 701,
+          "width": 181.45,
+          "height": 43
+        },
+        "firstSeen": 31.422,
+        "lastSeen": 31.422,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          31.422
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 31.422,
+        "selector": "#chk3 > span:nth-of-type(2)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 941.66,
+          "top": 703,
+          "right": 966.33,
+          "bottom": 742,
+          "width": 24.67,
+          "height": 39
+        },
+        "containerSelector": "#sc2_stamp",
+        "text": "✓",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 0.44,
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 941.66,
+          "y": 703,
+          "width": 24.67,
+          "height": 39
+        },
+        "firstSeen": 31.422,
+        "lastSeen": 31.422,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          31.422
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 67.333,
+        "selector": "#sc5_cam > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -256.65,
+          "top": 147,
+          "right": 68.15,
+          "bottom": 203.55,
+          "width": 324.8,
+          "height": 56.55
+        },
+        "containerSelector": "#root",
+        "text": "SPICE HUB CAFE",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 256.65
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -256.65,
+          "y": 147,
+          "width": 324.8,
+          "height": 56.55
+        },
+        "firstSeen": 67.333,
+        "lastSeen": 67.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          67.333
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 67.333,
+        "selector": "#sc5_cam > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(2)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -317.55,
+          "top": 242.7,
+          "right": 124.07,
+          "bottom": 280.4,
+          "width": 441.62,
+          "height": 37.7
+        },
+        "containerSelector": "#root",
+        "text": "PASTA ALFREDO ........ ₹340",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 317.55
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -317.55,
+          "y": 242.7,
+          "width": 441.62,
+          "height": 37.7
+        },
+        "firstSeen": 67.333,
+        "lastSeen": 67.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          67.333
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 67.333,
+        "selector": "#sc5_cam > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(3)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -317.55,
+          "top": 300.7,
+          "right": 127.71,
+          "bottom": 338.4,
+          "width": 445.26,
+          "height": 37.7
+        },
+        "containerSelector": "#root",
+        "text": "FARMHOUSE PIZZA .... ₹400",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 317.55
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -317.55,
+          "y": 300.7,
+          "width": 445.26,
+          "height": 37.7
+        },
+        "firstSeen": 67.333,
+        "lastSeen": 67.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          67.333
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 67.333,
+        "selector": "#sc5_cam > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(4)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -317.55,
+          "top": 358.7,
+          "right": 119.83,
+          "bottom": 396.4,
+          "width": 437.38,
+          "height": 37.7
+        },
+        "containerSelector": "#root",
+        "text": "COLD COFFEE ............ ₹160",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 317.55
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -317.55,
+          "y": 358.7,
+          "width": 437.38,
+          "height": 37.7
+        },
+        "firstSeen": 67.333,
+        "lastSeen": 67.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          67.333
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 67.333,
+        "selector": "#sc5_cam > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(5)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -291.8,
+          "top": 415.25,
+          "right": 103.3,
+          "bottom": 444.25,
+          "width": 395.1,
+          "height": 29
+        },
+        "containerSelector": "#root",
+        "text": "*ALL PRICES INCLUSIVE OF TAXES",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 291.8
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -291.8,
+          "y": 415.25,
+          "width": 395.1,
+          "height": 29
+        },
+        "firstSeen": 67.333,
+        "lastSeen": 67.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          67.333
+        ]
+      }
+    ],
+    "duration": 80.8,
+    "samples": [
+      4.489,
+      13.467,
+      22.444,
+      31.422,
+      40.4,
+      49.378,
+      58.356,
+      67.333,
+      76.311
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 44,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 7,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.28:1; WCAG AA requires 3:1.",
+        "text": "AC & LIGHT",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(34,197,94)",
+        "ratio": 2.28,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(90,90,90)",
+        "large": true,
+        "selector": "#seg2",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 97,
+          "y": 714,
+          "width": 228,
+          "height": 145
+        },
+        "time": 22.444,
+        "times": [
+          22.444
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.28:1; WCAG AA requires 3:1.",
+        "text": "✓",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(34,197,94)",
+        "ratio": 2.28,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(90,90,90)",
+        "large": true,
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 931,
+          "y": 700,
+          "width": 46,
+          "height": 46
+        },
+        "time": 22.444,
+        "times": [
+          22.444
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.28:1; WCAG AA requires 3:1.",
+        "text": "✓",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(34,197,94)",
+        "ratio": 2.28,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(90,90,90)",
+        "large": true,
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 931,
+          "y": 826,
+          "width": 46,
+          "height": 46
+        },
+        "time": 22.444,
+        "times": [
+          22.444
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.28:1; WCAG AA requires 3:1.",
+        "text": "✓",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(34,197,94)",
+        "ratio": 2.28,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(90,90,90)",
+        "large": true,
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 931,
+          "y": 952,
+          "width": 46,
+          "height": 46
+        },
+        "time": 22.444,
+        "times": [
+          22.444
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.67:1; WCAG AA requires 3:1.",
+        "text": "NATIONAL CONSUMER HELPLINE",
+        "fg": "rgb(100,116,139)",
+        "bg": "rgb(75,81,95)",
+        "ratio": 1.67,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(149,160,175)",
+        "large": true,
+        "selector": "div > div:nth-of-type(4) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 326.734375,
+          "y": 472,
+          "width": 326.515625,
+          "height": 24
+        },
+        "time": 40.4,
+        "times": [
+          40.4
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.01:1; WCAG AA requires 3:1.",
+        "text": "1915",
+        "fg": "rgb(14,90,88)",
+        "bg": "rgb(75,81,95)",
+        "ratio": 1.01,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(126,167,166)",
+        "large": true,
+        "selector": "#sc4_dial_num",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 401.953125,
+          "y": 514,
+          "width": 176.078125,
+          "height": 111
+        },
+        "time": 40.4,
+        "times": [
+          40.4
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.28:1; WCAG AA requires 3:1.",
+        "text": "CALL 1915",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(34,197,94)",
+        "ratio": 2.28,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(90,90,90)",
+        "large": true,
+        "selector": "#sc4_call_btn",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 370,
+          "y": 955,
+          "width": 240,
+          "height": 74
+        },
+        "time": 40.4,
+        "times": [
+          40.4
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      4.489,
+      22.444,
+      40.4,
+      58.356,
+      76.311
+    ],
+    "checked": 47,
+    "passed": 40
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"*ALL PRICES INCLUSIVE OF TAXES\" (5 words) is on screen 0.13 s (±0.01 s), under its 1.50 s floor: hold it about 0.5 s + 0.3 s a word (2.00 s here) before it leaves or changes; see references/motion.md.",
+        "text": "*ALL PRICES INCLUSIVE OF TAXES",
+        "selector": "#sc1_bg > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(5)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 6.43,
+          "y": 219.07,
+          "width": 412.38,
+          "height": 30.27000000000001
+        },
+        "time": 2.538,
+        "words": 5,
+        "seconds": 0.135,
+        "floorSeconds": 1.5,
+        "measured": [
+          {
+            "time": 2.158,
+            "opacity": 1,
+            "heightPx": 20
+          },
+          {
+            "time": 2.293,
+            "opacity": 1,
+            "heightPx": 21
+          },
+          {
+            "time": 2.428,
+            "opacity": 1,
+            "heightPx": 23
+          },
+          {
+            "time": 2.563,
+            "opacity": 1,
+            "heightPx": 30
+          },
+          {
+            "time": 2.698,
+            "opacity": 1,
+            "heightPx": 17
+          },
+          {
+            "time": 2.833,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.968,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 41 text elements stay under it for 0.5 s or more, the smallest \"MENU BILL\" at 14 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "MENU BILL",
+        "selector": "#f_amt > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 299.93,
+          "y": 637.99,
+          "width": 68.04,
+          "height": 19.29
+        },
+        "time": 50.449,
+        "times": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6.34,
+          18.75,
+          20.099,
+          21.583,
+          22.932,
+          32.914,
+          32.914,
+          32.914,
+          32.914,
+          36.286,
+          41.277,
+          43.435,
+          43.435,
+          45.593,
+          48.966,
+          49.101,
+          49.101,
+          50.449,
+          50.449,
+          50.449,
+          50.449,
+          52.338,
+          52.338,
+          57.059,
+          57.059,
+          57.059,
+          57.059,
+          57.059,
+          57.059
+        ],
+        "fontPx": 13.51,
+        "floorPx": 28,
+        "seconds": 6.61,
+        "elements": [
+          {
+            "selector": "#f_amt > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "MENU BILL",
+            "fontPx": 13.51,
+            "time": 50.449,
+            "seconds": 6.61
+          },
+          {
+            "selector": "#f_amt > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "EXTRA CHARGED",
+            "fontPx": 13.51,
+            "time": 50.449,
+            "seconds": 6.61
+          },
+          {
+            "selector": "#f_name > div:nth-of-type(1)",
+            "text": "CAFE NAME",
+            "fontPx": 13.94,
+            "time": 49.101,
+            "seconds": 7.958
+          },
+          {
+            "selector": "#sc1_bg > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(5)",
+            "text": "*ALL PRICES INCLUSIVE OF TAXES",
+            "fontPx": 16,
+            "time": 6.34,
+            "seconds": 2.833
+          },
+          {
+            "selector": "#sc3_cam > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(5)",
+            "text": "*ALL PRICES INCLUSIVE OF TAXES",
+            "fontPx": 16,
+            "time": 32.914,
+            "seconds": 3.237
+          },
+          {
+            "selector": "#sc5_cam > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(5)",
+            "text": "*ALL PRICES INCLUSIVE OF TAXES",
+            "fontPx": 16,
+            "time": 57.059,
+            "seconds": 12.275
+          },
+          {
+            "selector": "#f_proofs > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Bill Photo",
+            "fontPx": 16.4,
+            "time": 52.338,
+            "seconds": 4.721
+          },
+          {
+            "selector": "#f_proofs > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "UPI Proof",
+            "fontPx": 16.4,
+            "time": 52.338,
+            "seconds": 4.721
+          },
+          {
+            "selector": "#seg2",
+            "text": "AC & LIGHT",
+            "fontPx": 17.69,
+            "time": 20.099,
+            "seconds": 12.815
+          },
+          {
+            "selector": "#sc1_bill > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Food + Tax",
+            "fontPx": 18,
+            "time": 0,
+            "seconds": 2.698
+          },
+          {
+            "selector": "#sc1_bill > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "₹900",
+            "fontPx": 18,
+            "time": 0,
+            "seconds": 2.698
+          },
+          {
+            "selector": "#sc1_bill_sc_row > span:nth-of-type(1)",
+            "text": "Service Chg 20%",
+            "fontPx": 19,
+            "time": 0,
+            "seconds": 2.563
+          },
+          {
+            "selector": "#sc1_bill_sc_row > span:nth-of-type(2)",
+            "text": "+₹180",
+            "fontPx": 19,
+            "time": 0,
+            "seconds": 2.563
+          },
+          {
+            "selector": "#sc1_camera > div:nth-of-type(3) > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(3)",
+            "text": "COMPULSORY!",
+            "fontPx": 20,
+            "time": 0,
+            "seconds": 2.563
+          },
+          {
+            "selector": "#sc4_scr1 > div:nth-of-type(1)",
+            "text": "NATIONAL CONSUMER HELPLINE",
+            "fontPx": 20,
+            "time": 36.286,
+            "seconds": 4.182
+          },
+          {
+            "selector": "#sc5_cam > div:nth-of-type(3) > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(3)",
+            "text": "COMPULSORY!",
+            "fontPx": 20,
+            "time": 57.059,
+            "seconds": 5.261
+          },
+          {
+            "selector": "#seg4",
+            "text": "MUNAFA",
+            "fontPx": 20.52,
+            "time": 22.932,
+            "seconds": 9.982
+          },
+          {
+            "selector": "#sc1_bill > div:nth-of-type(1)",
+            "text": "SPICE HUB CAFE",
+            "fontPx": 21,
+            "time": 0,
+            "seconds": 2.563
+          },
+          {
+            "selector": "#f_name > div:nth-of-type(2)",
+            "text": "Spice Hub Cafe",
+            "fontPx": 21.37,
+            "time": 49.101,
+            "seconds": 7.958
+          },
+          {
+            "selector": "#sc1_bg > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(2)",
+            "text": "PASTA ALFREDO ........ ₹340",
+            "fontPx": 22,
+            "time": 0,
+            "seconds": 2.563
+          },
+          {
+            "selector": "#sc1_bg > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(3)",
+            "text": "FARMHOUSE PIZZA .... ₹400",
+            "fontPx": 22,
+            "time": 0,
+            "seconds": 2.563
+          },
+          {
+            "selector": "#sc1_bg > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(4)",
+            "text": "COLD COFFEE ............ ₹160",
+            "fontPx": 22,
+            "time": 0,
+            "seconds": 2.563
+          },
+          {
+            "selector": "#card_app > div:nth-of-type(2)",
+            "text": "2-Minute Complaint Form",
+            "fontPx": 22,
+            "time": 45.593,
+            "seconds": 3.103
+          },
+          {
+            "selector": "#sc5_cam > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(2)",
+            "text": "PASTA ALFREDO ........ ₹340",
+            "fontPx": 22,
+            "time": 57.059,
+            "seconds": 5.261
+          },
+          {
+            "selector": "#sc5_cam > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(3)",
+            "text": "FARMHOUSE PIZZA .... ₹400",
+            "fontPx": 22,
+            "time": 57.059,
+            "seconds": 5.261
+          },
+          {
+            "selector": "#sc5_cam > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(4)",
+            "text": "COLD COFFEE ............ ₹160",
+            "fontPx": 22,
+            "time": 57.059,
+            "seconds": 5.261
+          },
+          {
+            "selector": "#sc3_cam > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(2)",
+            "text": "PASTA ALFREDO ........ ₹340",
+            "fontPx": 22.01,
+            "time": 32.914,
+            "seconds": 3.237
+          },
+          {
+            "selector": "#sc3_cam > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(3)",
+            "text": "FARMHOUSE PIZZA .... ₹400",
+            "fontPx": 22.01,
+            "time": 32.914,
+            "seconds": 3.237
+          },
+          {
+            "selector": "#sc3_cam > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(4)",
+            "text": "COLD COFFEE ............ ₹160",
+            "fontPx": 22.01,
+            "time": 32.914,
+            "seconds": 3.237
+          },
+          {
+            "selector": "#sc1_bill > div:nth-of-type(4) > span:nth-of-type(1)",
+            "text": "TOTAL",
+            "fontPx": 23,
+            "time": 0,
+            "seconds": 2.563
+          },
+          {
+            "selector": "#sc1_bill > div:nth-of-type(4) > span:nth-of-type(2)",
+            "text": "₹1,080",
+            "fontPx": 23,
+            "time": 0,
+            "seconds": 2.563
+          },
+          {
+            "selector": "#f_amt > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "₹900",
+            "fontPx": 23.16,
+            "time": 50.449,
+            "seconds": 6.61
+          },
+          {
+            "selector": "#f_amt > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "+₹180",
+            "fontPx": 23.16,
+            "time": 50.449,
+            "seconds": 6.61
+          },
+          {
+            "selector": "#seg3",
+            "text": "STAFF PAY",
+            "fontPx": 23.64,
+            "time": 21.583,
+            "seconds": 11.331
+          },
+          {
+            "selector": "#card_wa > div:nth-of-type(1)",
+            "text": "WhatsApp Helpline",
+            "fontPx": 24,
+            "time": 41.277,
+            "seconds": 7.419
+          },
+          {
+            "selector": "#card_web > div:nth-of-type(1)",
+            "text": "Official Portal",
+            "fontPx": 24,
+            "time": 43.435,
+            "seconds": 5.261
+          },
+          {
+            "selector": "#seg1",
+            "text": "FOOD COST",
+            "fontPx": 24.27,
+            "time": 18.75,
+            "seconds": 14.164
+          },
+          {
+            "selector": "#sc1_camera > div:nth-of-type(3) > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+            "text": "SERVICE CHARGE",
+            "fontPx": 25,
+            "time": 0,
+            "seconds": 2.428
+          },
+          {
+            "selector": "#sc5_cam > div:nth-of-type(3) > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+            "text": "SERVICE CHARGE",
+            "fontPx": 25,
+            "time": 57.059,
+            "seconds": 5.126
+          },
+          {
+            "selector": "#card_web > div:nth-of-type(2)",
+            "text": "consumerhelpline.gov.in",
+            "fontPx": 26,
+            "time": 43.435,
+            "seconds": 5.261
+          },
+          {
+            "selector": "#sc4_scr3 > div:nth-of-type(1)",
+            "text": "NCH COMPLAINT FORM",
+            "fontPx": 26,
+            "time": 48.966,
+            "seconds": 8.093
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.134999999999998,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

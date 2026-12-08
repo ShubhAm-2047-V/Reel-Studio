@@ -1,0 +1,502 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "gsap_timeline_set_initial_hide",
+        "severity": "warning",
+        "message": "Initial hidden state for \"#cap_box\" is set via tl.set(...) at position 0 inside the paused timeline. A zero-duration set at 0 does not render while the playhead sits exactly at 0, so frame 0 shows the un-hidden state.",
+        "selector": "#cap_box",
+        "dataAttributes": {},
+        "sourceFile": "E:\\123\\reel_snake\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use gsap.set(...) (immediate, outside the timeline) for initial states, or author the hidden state directly in CSS/attributes."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 6,
+    "infoCount": 4,
+    "findings": [
+      {
+        "selector": "#sn1_title > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 135.68,
+          "y": 286.75,
+          "width": 808.62,
+          "height": 86.5
+        },
+        "time": 3.244,
+        "rect": {
+          "left": 135.68,
+          "top": 286.75,
+          "right": 944.3,
+          "bottom": 373.25,
+          "width": 808.62,
+          "height": 86.5
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "🐍 HIDDEN FOR 60 YEARS!",
+        "message": "<div> \"🐍 HIDDEN FOR 60 YEARS!\" is outside the safe area: YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.244,
+        "lastSeen": 3.244,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.244
+        ]
+      },
+      {
+        "selector": "#cap_box",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 121.45,
+          "y": 1430,
+          "width": 763.1,
+          "height": 153.31
+        },
+        "time": 3.244,
+        "rect": {
+          "left": 121.45,
+          "top": 1430,
+          "right": 884.55,
+          "bottom": 1583.31,
+          "width": 763.1,
+          "height": 153.31
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "A snake sat in front of scientists for —and nobo",
+        "message": "<div> \"A snake sat in front of scientists for —and nobo\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.244,
+        "lastSeen": 55.156,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          3.244,
+          9.733,
+          16.222,
+          22.711,
+          29.2,
+          35.689,
+          42.178,
+          48.667,
+          55.156
+        ]
+      },
+      {
+        "selector": "#sn3_title > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 195.07,
+          "y": 246.82,
+          "width": 689.86,
+          "height": 73.74
+        },
+        "time": 22.711,
+        "rect": {
+          "left": 195.07,
+          "top": 246.82,
+          "right": 884.93,
+          "bottom": 320.56,
+          "width": 689.86,
+          "height": 73.74
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "2022 • NATHAN KUTOK 🔍",
+        "message": "<div> \"2022 • NATHAN KUTOK 🔍\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 22.711,
+        "lastSeen": 22.711,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          22.711
+        ]
+      },
+      {
+        "selector": "#sn4_title > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 199.17,
+          "y": 265.51,
+          "width": 681.65,
+          "height": 65.67
+        },
+        "time": 35.689,
+        "rect": {
+          "left": 199.17,
+          "top": 265.51,
+          "right": 880.82,
+          "bottom": 331.18,
+          "width": 681.65,
+          "height": 65.67
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "🇲🇽 MEXICO • 6 MORE SNAKES",
+        "message": "<div> \"🇲🇽 MEXICO • 6 MORE SNAKES\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 35.689,
+        "lastSeen": 35.689,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          35.689
+        ]
+      },
+      {
+        "selector": "#sn5_title > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 314.04,
+          "y": 281.73,
+          "width": 451.92,
+          "height": 44.51
+        },
+        "time": 42.178,
+        "rect": {
+          "left": 314.04,
+          "top": 281.73,
+          "right": 765.96,
+          "bottom": 326.24,
+          "width": 451.92,
+          "height": 44.51
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "NEW SPECIES CONFIRMED!",
+        "message": "<div> \"NEW SPECIES CONFIRMED!\" is outside the safe area: YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 42.178,
+        "lastSeen": 48.667,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          42.178,
+          48.667
+        ]
+      },
+      {
+        "selector": "#sn5_title > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 171.93,
+          "y": 306.85,
+          "width": 736.13,
+          "height": 73.66
+        },
+        "time": 48.667,
+        "rect": {
+          "left": 171.93,
+          "top": 306.85,
+          "right": 908.06,
+          "bottom": 380.51,
+          "width": 736.13,
+          "height": 73.66
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Thamnophis citlaltepetl 🐍",
+        "message": "<div> \"Thamnophis citlaltepetl 🐍\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 48.667,
+        "lastSeen": 48.667,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          48.667
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 3.244,
+        "selector": "#sn1_cam > div:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -16.04,
+          "top": 1267.03,
+          "right": 1096.04,
+          "bottom": 1951.78,
+          "width": 1112.08,
+          "height": 684.75
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 31.78
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -16.04,
+          "y": 1267.03,
+          "width": 1112.08,
+          "height": 684.75
+        },
+        "firstSeen": 3.244,
+        "lastSeen": 3.244,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.244
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 22.711,
+        "selector": "#sn3_cam > div:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -54.38,
+          "top": 1295.78,
+          "right": 1134.38,
+          "bottom": 2027.75,
+          "width": 1188.76,
+          "height": 731.97
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 54.38,
+          "right": 54.38,
+          "bottom": 107.75
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -54.38,
+          "y": 1295.78,
+          "width": 1188.76,
+          "height": 731.97
+        },
+        "firstSeen": 22.711,
+        "lastSeen": 22.711,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          22.711
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 35.689,
+        "selector": "#sn4_cam > div:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -41.26,
+          "top": 1285.94,
+          "right": 1121.26,
+          "bottom": 2001.75,
+          "width": 1162.51,
+          "height": 715.81
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 41.26,
+          "right": 41.26,
+          "bottom": 81.75
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -41.26,
+          "y": 1285.94,
+          "width": 1162.51,
+          "height": 715.81
+        },
+        "firstSeen": 35.689,
+        "lastSeen": 35.689,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          35.689
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 42.178,
+        "selector": "#sn5_cam > div:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -18.95,
+          "top": 1269.22,
+          "right": 1098.95,
+          "bottom": 1957.56,
+          "width": 1117.91,
+          "height": 688.34
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 37.56
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -18.95,
+          "y": 1269.22,
+          "width": 1117.91,
+          "height": 688.34
+        },
+        "firstSeen": 42.178,
+        "lastSeen": 48.667,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          42.178,
+          48.667
+        ]
+      }
+    ],
+    "duration": 58.4,
+    "samples": [
+      3.244,
+      9.733,
+      16.222,
+      22.711,
+      29.2,
+      35.689,
+      42.178,
+      48.667,
+      55.156
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 10,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      3.244,
+      16.222,
+      29.2,
+      42.178,
+      55.156
+    ],
+    "checked": 19,
+    "passed": 19
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 468
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

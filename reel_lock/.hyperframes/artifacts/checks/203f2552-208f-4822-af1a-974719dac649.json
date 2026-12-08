@@ -1,0 +1,456 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "gsap_timeline_set_initial_hide",
+        "severity": "warning",
+        "message": "Initial hidden state for \"#cap_box\" is set via tl.set(...) at position 0 inside the paused timeline. A zero-duration set at 0 does not render while the playhead sits exactly at 0, so frame 0 shows the un-hidden state.",
+        "selector": "#cap_box",
+        "dataAttributes": {},
+        "sourceFile": "E:\\123\\reel_lock\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use gsap.set(...) (immediate, outside the timeline) for initial states, or author the hidden state directly in CSS/attributes."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 6,
+    "infoCount": 3,
+    "findings": [
+      {
+        "selector": "#l1_title > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 103.36,
+          "y": 282.32,
+          "width": 873.26,
+          "height": 87.18
+        },
+        "time": 3.056,
+        "rect": {
+          "left": 103.36,
+          "top": 282.32,
+          "right": 976.62,
+          "bottom": 369.5,
+          "width": 873.26,
+          "height": 87.18
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "🔒 LOCKED FOR 400 YEARS!",
+        "message": "<div> \"🔒 LOCKED FOR 400 YEARS!\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.056,
+        "lastSeen": 3.056,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.056
+        ]
+      },
+      {
+        "selector": "#cap_box",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 141.92,
+          "y": 1430,
+          "width": 722.14,
+          "height": 153.31
+        },
+        "time": 3.056,
+        "rect": {
+          "left": 141.92,
+          "top": 1430,
+          "right": 864.06,
+          "bottom": 1583.31,
+          "width": 722.14,
+          "height": 153.31
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "A lock stayed sealed for —cracking its code reve",
+        "message": "<div> \"A lock stayed sealed for —cracking its code reve\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.056,
+        "lastSeen": 51.944,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          3.056,
+          9.167,
+          15.278,
+          21.389,
+          27.5,
+          33.611,
+          39.722,
+          45.833,
+          51.944
+        ]
+      },
+      {
+        "selector": "#l2_title > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 228.28,
+          "y": 258.6,
+          "width": 623.44,
+          "height": 72.3
+        },
+        "time": 15.278,
+        "rect": {
+          "left": 228.28,
+          "top": 258.6,
+          "right": 851.72,
+          "bottom": 330.9,
+          "width": 623.44,
+          "height": 72.3
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "🌊 WALES COAST • 1583",
+        "message": "<div> \"🌊 WALES COAST • 1583\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 15.278,
+        "lastSeen": 15.278,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          15.278
+        ]
+      },
+      {
+        "selector": "#l3_title > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 240.05,
+          "y": 248.24,
+          "width": 599.89,
+          "height": 73.57
+        },
+        "time": 21.389,
+        "rect": {
+          "left": 240.05,
+          "top": 248.24,
+          "right": 839.94,
+          "bottom": 321.81,
+          "width": 599.89,
+          "height": 73.57
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "⛵ SHIP: ANN FRANCIS",
+        "message": "<div> \"⛵ SHIP: ANN FRANCIS\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 21.389,
+        "lastSeen": 21.389,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.389
+        ]
+      },
+      {
+        "selector": "#l4_title > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 162.18,
+          "y": 264.65,
+          "width": 755.63,
+          "height": 72.22
+        },
+        "time": 33.611,
+        "rect": {
+          "left": 162.18,
+          "top": 264.65,
+          "right": 917.81,
+          "bottom": 336.87,
+          "width": 755.63,
+          "height": 72.22
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "🔬 CT SCAN REVEALS INSIDE!",
+        "message": "<div> \"🔬 CT SCAN REVEALS INSIDE!\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 33.611,
+        "lastSeen": 33.611,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          33.611
+        ]
+      },
+      {
+        "selector": "#l5_code > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 324.9,
+          "y": 282.55,
+          "width": 430.19,
+          "height": 46.52
+        },
+        "time": 39.722,
+        "rect": {
+          "left": 324.9,
+          "top": 282.55,
+          "right": 755.09,
+          "bottom": 329.07,
+          "width": 430.19,
+          "height": 46.52
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "4-LETTER SECRET CODE",
+        "message": "<div> \"4-LETTER SECRET CODE\" is outside the safe area: YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 39.722,
+        "lastSeen": 45.833,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          39.722,
+          45.833
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 3.056,
+        "selector": "#l1_cam > div:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -20.41,
+          "top": 1270.31,
+          "right": 1100.41,
+          "bottom": 1960.45,
+          "width": 1120.82,
+          "height": 690.14
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 40.45
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -20.41,
+          "y": 1270.31,
+          "width": 1120.82,
+          "height": 690.14
+        },
+        "firstSeen": 3.056,
+        "lastSeen": 3.056,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.056
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 33.611,
+        "selector": "#l4_cam > div:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -42.12,
+          "top": 1286.59,
+          "right": 1122.12,
+          "bottom": 2003.46,
+          "width": 1164.24,
+          "height": 716.87
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 42.12,
+          "right": 42.12,
+          "bottom": 83.46
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -42.12,
+          "y": 1286.59,
+          "width": 1164.24,
+          "height": 716.87
+        },
+        "firstSeen": 33.611,
+        "lastSeen": 33.611,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          33.611
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 39.722,
+        "selector": "#l5_cam > div:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -18.14,
+          "top": 1268.61,
+          "right": 1098.14,
+          "bottom": 1955.95,
+          "width": 1116.29,
+          "height": 687.34
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 35.95
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -18.14,
+          "y": 1268.61,
+          "width": 1116.29,
+          "height": 687.34
+        },
+        "firstSeen": 39.722,
+        "lastSeen": 45.833,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          39.722,
+          45.833
+        ]
+      }
+    ],
+    "duration": 55,
+    "samples": [
+      3.056,
+      9.167,
+      15.278,
+      21.389,
+      27.5,
+      33.611,
+      39.722,
+      45.833,
+      51.944
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 9,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      3.056,
+      15.278,
+      27.5,
+      39.722,
+      51.944
+    ],
+    "checked": 17,
+    "passed": 17
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 440
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

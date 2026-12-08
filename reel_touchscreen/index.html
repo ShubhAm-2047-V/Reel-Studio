@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="hi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800&family=Poppins:wght@700;800;900&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="assets/js/lip_sync_data.js"></script>
+    <script src="assets/js/touch_lib.js"></script>
+    <script src="assets/js/sc1_hook.js"></script>
+    <script src="assets/js/sc2_smartphone.js"></script>
+    <script src="assets/js/sc3_electricity.js"></script>
+    <script src="assets/js/sc4_engineer.js"></script>
+    <script src="assets/js/sc5_reveal.js"></script>
+    <script src="assets/js/sc6_ending.js"></script>
+    <script src="assets/js/captions_track.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #FDF4E7;
+        font-family: 'Poppins', sans-serif;
+      }
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+      }
+      .clip {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="69.80"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div id="sc1_hook"        class="clip" data-composition-id="sc1_hook"        data-start="0.00"  data-duration="11.80" data-track-index="1" data-track-kind="graphics"></div>
+      <div id="sc2_smartphone"  class="clip" data-composition-id="sc2_smartphone"  data-start="11.80" data-duration="11.50" data-track-index="1" data-track-kind="graphics"></div>
+      <div id="sc3_electricity" class="clip" data-composition-id="sc3_electricity" data-start="23.30" data-duration="12.00" data-track-index="1" data-track-kind="graphics"></div>
+      <div id="sc4_engineer"    class="clip" data-composition-id="sc4_engineer"    data-start="35.30" data-duration="12.30" data-track-index="1" data-track-kind="graphics"></div>
+      <div id="sc5_reveal"      class="clip" data-composition-id="sc5_reveal"      data-start="47.60" data-duration="12.90" data-track-index="1" data-track-kind="graphics"></div>
+      <div id="sc6_ending"      class="clip" data-composition-id="sc6_ending"      data-start="60.50" data-duration="9.30"  data-track-index="1" data-track-kind="graphics"></div>
+      <div id="captions_track"  class="clip" data-composition-id="captions_track"  data-start="0.00"  data-duration="69.80" data-track-index="2" data-track-kind="captions"></div>
+
+      <audio id="vo_1"  src="assets/voice/v01_q_s1.wav" data-start="0.10"  data-duration="5.99" data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_2"  src="assets/voice/v02_e_s1.wav" data-start="6.25"  data-duration="5.41" data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_3"  src="assets/voice/v03_q_s2.wav" data-start="11.95" data-duration="4.42" data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_4"  src="assets/voice/v04_e_s2.wav" data-start="16.55" data-duration="6.64" data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_5"  src="assets/voice/v05_q_s3.wav" data-start="23.45" data-duration="4.33" data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_6"  src="assets/voice/v06_e_s3.wav" data-start="27.95" data-duration="7.19" data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_7"  src="assets/voice/v07_q_s4.wav" data-start="35.45" data-duration="4.50" data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_8"  src="assets/voice/v08_e_s4.wav" data-start="40.15" data-duration="7.33" data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_9"  src="assets/voice/v09_e_s5.wav" data-start="47.75" data-duration="7.34" data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_10" src="assets/voice/v10_q_s5.wav" data-start="55.25" data-duration="5.11" data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_11" src="assets/voice/v11_q_s6.wav" data-start="60.65" data-duration="3.46" data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_12" src="assets/voice/v12_e_s6.wav" data-start="64.30" data-duration="4.95" data-track-index="3" data-has-audio="true"></audio>
+
+      <audio id="sfx_tap1" src="assets/sfx/click.mp3"   data-start="0.20"  data-duration="0.25" data-track-index="4" data-has-audio="true" data-volume="0.45"></audio>
+      <audio id="sfx_tap2" src="assets/sfx/click.mp3"   data-start="0.70"  data-duration="0.25" data-track-index="4" data-has-audio="true" data-volume="0.45"></audio>
+      <audio id="sfx_ele"  src="assets/sfx/chime.mp3"   data-start="27.90" data-duration="0.90" data-track-index="4" data-has-audio="true" data-volume="0.40"></audio>
+      <audio id="sfx_cta"  src="assets/sfx/sparkle.mp3" data-start="64.30" data-duration="0.90" data-track-index="4" data-has-audio="true" data-volume="0.45"></audio>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      registerTouchSc1(document.getElementById("sc1_hook"));
+      registerTouchSc2(document.getElementById("sc2_smartphone"));
+      registerTouchSc3(document.getElementById("sc3_electricity"));
+      registerTouchSc4(document.getElementById("sc4_engineer"));
+      registerTouchSc5(document.getElementById("sc5_reveal"));
+      registerTouchSc6(document.getElementById("sc6_ending"));
+      registerTouchCaptions(document.getElementById("captions_track"));
+    </script>
+  </body>
+</html>
+

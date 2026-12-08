@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="hi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800&family=Poppins:wght@700;800;900&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="assets/js/lip_sync_data.js"></script>
+    <script src="assets/js/snake_lib.js"></script>
+    <script src="assets/js/sc1_hook.js"></script>
+    <script src="assets/js/sc2_student.js"></script>
+    <script src="assets/js/sc3_2022.js"></script>
+    <script src="assets/js/sc4_dna.js"></script>
+    <script src="assets/js/sc5_twist.js"></script>
+    <script src="assets/js/sc6_ending.js"></script>
+    <script src="assets/js/captions_track.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #D1FAE5;
+        font-family: 'Poppins', sans-serif;
+      }
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+      }
+      .clip {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="58.40"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div id="sc1_hook"       class="clip" data-composition-id="sc1_hook"       data-start="0.00"  data-duration="8.40"  data-track-index="1" data-track-kind="graphics"></div>
+      <div id="sc2_student"    class="clip" data-composition-id="sc2_student"    data-start="8.40"  data-duration="5.60"  data-track-index="1" data-track-kind="graphics"></div>
+      <div id="sc3_2022"       class="clip" data-composition-id="sc3_2022"       data-start="14.00" data-duration="12.00" data-track-index="1" data-track-kind="graphics"></div>
+      <div id="sc4_dna"        class="clip" data-composition-id="sc4_dna"        data-start="26.00" data-duration="11.40" data-track-index="1" data-track-kind="graphics"></div>
+      <div id="sc5_twist"      class="clip" data-composition-id="sc5_twist"      data-start="37.40" data-duration="12.00" data-track-index="1" data-track-kind="graphics"></div>
+      <div id="sc6_ending"     class="clip" data-composition-id="sc6_ending"     data-start="49.40" data-duration="9.00"  data-track-index="1" data-track-kind="graphics"></div>
+      <div id="captions_track" class="clip" data-composition-id="captions_track" data-start="0.00"  data-duration="58.40" data-track-index="2" data-track-kind="captions"></div>
+
+      <audio id="vo_1"  src="assets/voice/v01_d1_hook.wav"  data-start="0.10"  data-duration="8.18"  data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_2"  src="assets/voice/v02_d2_ask.wav"   data-start="8.55"  data-duration="3.11"  data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_3"  src="assets/voice/v03_d1_ans.wav"   data-start="11.85" data-duration="2.04"  data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_4"  src="assets/voice/v04_d1_2022.wav"  data-start="14.15" data-duration="11.67" data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_5"  src="assets/voice/v05_d2_dna.wav"   data-start="26.15" data-duration="3.20"  data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_6"  src="assets/voice/v06_d1_dna.wav"   data-start="29.55" data-duration="7.76"  data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_7"  src="assets/voice/v07_d1_twist.wav" data-start="37.55" data-duration="7.19"  data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_8"  src="assets/voice/v08_d2_twist.wav" data-start="44.90" data-duration="4.36"  data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_9"  src="assets/voice/v09_d1_cta.wav"   data-start="49.55" data-duration="4.97"  data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_10" src="assets/voice/v10_d2_end.wav"   data-start="54.70" data-duration="3.36"  data-track-index="3" data-has-audio="true"></audio>
+
+      <audio id="sfx_rev" src="assets/sfx/chime.mp3"   data-start="37.40" data-duration="0.90" data-track-index="4" data-has-audio="true" data-volume="0.40"></audio>
+      <audio id="sfx_cta" src="assets/sfx/sparkle.mp3" data-start="49.40" data-duration="0.90" data-track-index="4" data-has-audio="true" data-volume="0.45"></audio>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      registerSnakeSc1(document.getElementById("sc1_hook"));
+      registerSnakeSc2(document.getElementById("sc2_student"));
+      registerSnakeSc3(document.getElementById("sc3_2022"));
+      registerSnakeSc4(document.getElementById("sc4_dna"));
+      registerSnakeSc5(document.getElementById("sc5_twist"));
+      registerSnakeSc6(document.getElementById("sc6_ending"));
+      registerSnakeCaptions(document.getElementById("captions_track"));
+    </script>
+  </body>
+</html>
+

@@ -1,0 +1,100 @@
+[
+  {
+    "id": "v01_aarav_bill",
+    "voice": "hm_omega",
+    "dur": 5.894,
+    "caption": "Bhaiya, khana toh ₹900 ka tha, ye ₹180 Service Charge kis baat ka?",
+    "file": "assets/voice_refstyle/v01_aarav_bill.wav"
+  },
+  {
+    "id": "v02_mgr_excuse",
+    "voice": "hm_psi",
+    "dur": 5.324,
+    "caption": "Sir, AC, music aur table service ka lagta hai! Yahan sab dete hain!",
+    "file": "assets/voice_refstyle/v02_mgr_excuse.wav"
+  },
+  {
+    "id": "v03_aarav_sc",
+    "voice": "hm_omega",
+    "dur": 6.465,
+    "caption": "Bhaiya, Service Charge aur GST mein farq pata hai? Service Charge tax nahi hai!",
+    "file": "assets/voice_refstyle/v03_aarav_sc.wav"
+  },
+  {
+    "id": "v04_aarav_meter",
+    "voice": "hm_omega",
+    "dur": 7.634,
+    "caption": "Food, AC, staff salary aur munafa—sab pehle se MENU PRICE ke andar hai!",
+    "file": "assets/voice_refstyle/v04_aarav_meter.wav"
+  },
+  {
+    "id": "v05_aarav_rule",
+    "voice": "hm_omega",
+    "dur": 6.512,
+    "caption": "CCPA rule ke hisaab se Service Charge OPTIONAL hai—NOT COMPULSORY!",
+    "file": "assets/voice_refstyle/v05_aarav_rule.wav"
+  },
+  {
+    "id": "v06_mgr_smug",
+    "voice": "hm_psi",
+    "dur": 2.912,
+    "caption": "Toh kya kar lega? Bill toh poora dena hi padega!",
+    "file": "assets/voice_refstyle/v06_mgr_smug.wav"
+  },
+  {
+    "id": "v07_aarav_1915",
+    "voice": "hm_omega",
+    "dur": 4.139,
+    "caption": "Bas ek call: 1915 — National Consumer Helpline!",
+    "file": "assets/voice_refstyle/v07_aarav_1915.wav"
+  },
+  {
+    "id": "v08_aarav_apps",
+    "voice": "hm_omega",
+    "dur": 8.241,
+    "caption": "Call nahi karna? WhatsApp karo 8800001915, ya NCH App pe complaint daalo!",
+    "file": "assets/voice_refstyle/v08_aarav_apps.wav"
+  },
+  {
+    "id": "v09_aarav_form",
+    "voice": "hm_omega",
+    "dur": 7.67,
+    "caption": "Cafe ka naam, bill amount aur extra charge bharo! Bill photo + UPI screenshot... aur SUBMIT!",
+    "file": "assets/voice_refstyle/v09_aarav_form.wav"
+  },
+  {
+    "id": "v10_diner_crowd",
+    "voice": "hf_alpha",
+    "dur": 4.663,
+    "caption": "Humse bhi kal ₹250 extra liye the! Hum bhi complaint karenge!",
+    "file": "assets/voice_refstyle/v10_diner_crowd.wav"
+  },
+  {
+    "id": "v11_mgr_panic",
+    "voice": "hm_psi",
+    "dur": 7.016,
+    "caption": "Arre ruko sir! Galti ho gayi! Ye lo ₹180 wapas, aaj ke baad kabhi nahi lunga!",
+    "file": "assets/voice_refstyle/v11_mgr_panic.wav"
+  },
+  {
+    "id": "v12_aarav_tip",
+    "voice": "hm_omega",
+    "dur": 6.572,
+    "caption": "Yaad rakhna: Service Charge aapki marzi hai! Photo lo, mana karo, ya 1915 pe report karo!",
+    "file": "assets/voice_refstyle/v12_aarav_tip.wav"
+  },
+  {
+    "id": "v13_mgr_ask",
+    "voice": "hm_psi",
+    "dur": 1.839,
+    "caption": "Aur tujhe ye sab kaise pata?",
+    "file": "assets/voice_refstyle/v13_mgr_ask.wav"
+  },
+  {
+    "id": "v14_aarav_cta",
+    "voice": "hm_omega",
+    "dur": 2.643,
+    "caption": "Kyunki main SmartGrahak ko FOLLOW karta hoon!",
+    "file": "assets/voice_refstyle/v14_aarav_cta.wav"
+  }
+]

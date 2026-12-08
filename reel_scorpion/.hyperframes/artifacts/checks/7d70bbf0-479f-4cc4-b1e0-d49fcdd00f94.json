@@ -1,0 +1,565 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "gsap_timeline_set_initial_hide",
+        "severity": "warning",
+        "message": "Initial hidden state for \"#cap_box\" is set via tl.set(...) at position 0 inside the paused timeline. A zero-duration set at 0 does not render while the playhead sits exactly at 0, so frame 0 shows the un-hidden state.",
+        "selector": "#cap_box",
+        "dataAttributes": {},
+        "sourceFile": "E:\\123\\reel_scorpion\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use gsap.set(...) (immediate, outside the timeline) for initial states, or author the hidden state directly in CSS/attributes."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 8,
+    "infoCount": 4,
+    "findings": [
+      {
+        "code": "rotation_pivot_drift",
+        "severity": "warning",
+        "time": 30.861,
+        "selector": "#sq4_c1_svg > g:nth-of-type(5) > g:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 813.35,
+          "y": 956.97,
+          "width": 35.76,
+          "height": 108.06
+        },
+        "rect": {
+          "left": 813.35,
+          "top": 956.97,
+          "right": 849.11,
+          "bottom": 1065.03,
+          "width": 35.76,
+          "height": 108.06
+        },
+        "message": "Rotating element's bounding-box center drifts 44px across rotation — it is not spinning about its own center (check transformOrigin/svgOrigin).",
+        "fixHint": "The bounding-box center should stay fixed while the element spins; check its transformOrigin/svgOrigin so rotation pivots about the element's own center rather than a point in a coordinate space it was resized out of.",
+        "firstSeen": 30.861,
+        "lastSeen": 30.861,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          30.861
+        ]
+      },
+      {
+        "selector": "#sq1_title > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 143.86,
+          "y": 274.06,
+          "width": 792.28,
+          "height": 88.45
+        },
+        "time": 2.806,
+        "rect": {
+          "left": 143.86,
+          "top": 274.06,
+          "right": 936.14,
+          "bottom": 362.51,
+          "width": 792.28,
+          "height": 88.45
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "🦂 GLOWING SCORPION!",
+        "message": "<div> \"🦂 GLOWING SCORPION!\" is outside the safe area: YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.806,
+        "lastSeen": 2.806,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.806
+        ]
+      },
+      {
+        "selector": "#cap_box",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 113.64,
+          "y": 1430,
+          "width": 778.72,
+          "height": 103.16
+        },
+        "time": 2.806,
+        "rect": {
+          "left": 113.64,
+          "top": 1430,
+          "right": 892.36,
+          "bottom": 1533.16,
+          "width": 778.72,
+          "height": 103.16
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Scientists found a scorpion that in the dark! GL",
+        "message": "<div> \"Scientists found a scorpion that in the dark! GL\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.806,
+        "lastSeen": 47.694,
+        "occurrences": 8,
+        "heldMs": 0,
+        "times": [
+          2.806,
+          8.417,
+          14.028,
+          19.639,
+          25.25,
+          36.472,
+          42.083,
+          47.694
+        ]
+      },
+      {
+        "selector": "#sq2_title > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 179.44,
+          "y": 274.11,
+          "width": 721.1,
+          "height": 70.41
+        },
+        "time": 8.417,
+        "rect": {
+          "left": 179.44,
+          "top": 274.11,
+          "right": 900.54,
+          "bottom": 344.52,
+          "width": 721.1,
+          "height": 70.41
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "🏜️ ATACAMA DESERT, CHILE",
+        "message": "<div> \"🏜️ ATACAMA DESERT, CHILE\" is outside the safe area: YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 8.417,
+        "lastSeen": 8.417,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.417
+        ]
+      },
+      {
+        "selector": "#sq3_title > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 248.96,
+          "y": 277.83,
+          "width": 582.08,
+          "height": 76.22
+        },
+        "time": 14.028,
+        "rect": {
+          "left": 248.96,
+          "top": 277.83,
+          "right": 831.04,
+          "bottom": 354.05,
+          "width": 582.08,
+          "height": 76.22
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "🔦 NIGHT UV SEARCH",
+        "message": "<div> \"🔦 NIGHT UV SEARCH\" is outside the safe area: YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 14.028,
+        "lastSeen": 14.028,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.028
+        ]
+      },
+      {
+        "selector": "#sq4_title > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 149.12,
+          "y": 283.11,
+          "width": 781.76,
+          "height": 69.95
+        },
+        "time": 25.25,
+        "rect": {
+          "left": 149.12,
+          "top": 283.11,
+          "right": 930.88,
+          "bottom": 353.06,
+          "width": 781.76,
+          "height": 69.95
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "UV LIGHT ➔ GLOWING BODY ✨",
+        "message": "<div> \"UV LIGHT ➔ GLOWING BODY ✨\" is outside the safe area: YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 25.25,
+        "lastSeen": 30.861,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          25.25,
+          30.861
+        ]
+      },
+      {
+        "selector": "#sq5_title > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 304.09,
+          "y": 273.82,
+          "width": 471.82,
+          "height": 45.13
+        },
+        "time": 36.472,
+        "rect": {
+          "left": 304.09,
+          "top": 273.82,
+          "right": 775.91,
+          "bottom": 318.95,
+          "width": 471.82,
+          "height": 45.13
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "NEW SPECIES DISCOVERED!",
+        "message": "<div> \"NEW SPECIES DISCOVERED!\" is outside the safe area: YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 36.472,
+        "lastSeen": 42.083,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          36.472,
+          42.083
+        ]
+      },
+      {
+        "selector": "#sq5_title > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 179.64,
+          "y": 331.55,
+          "width": 720.7,
+          "height": 67.16
+        },
+        "time": 36.472,
+        "rect": {
+          "left": 179.64,
+          "top": 331.55,
+          "right": 900.34,
+          "bottom": 398.71,
+          "width": 720.7,
+          "height": 67.16
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Brachistosternus ascotan 🦂",
+        "message": "<div> \"Brachistosternus ascotan 🦂\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 36.472,
+        "lastSeen": 42.083,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          36.472,
+          42.083
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 2.806,
+        "selector": "#sq1_cam > div:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -28.57,
+          "top": 1276.42,
+          "right": 1108.57,
+          "bottom": 1976.6,
+          "width": 1137.13,
+          "height": 700.18
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 28.57,
+          "right": 28.57,
+          "bottom": 56.6
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -28.57,
+          "y": 1276.42,
+          "width": 1137.13,
+          "height": 700.18
+        },
+        "firstSeen": 2.806,
+        "lastSeen": 2.806,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.806
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 14.028,
+        "selector": "#sq3_cam > div:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -23.81,
+          "top": 1272.86,
+          "right": 1103.81,
+          "bottom": 1967.19,
+          "width": 1127.63,
+          "height": 694.33
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 47.19
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -23.81,
+          "y": 1272.86,
+          "width": 1127.63,
+          "height": 694.33
+        },
+        "firstSeen": 14.028,
+        "lastSeen": 14.028,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.028
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 25.25,
+        "selector": "#sq4_cam > div:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -23.76,
+          "top": 1272.82,
+          "right": 1103.76,
+          "bottom": 1967.08,
+          "width": 1127.52,
+          "height": 694.26
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 47.08
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -23.76,
+          "y": 1272.82,
+          "width": 1127.52,
+          "height": 694.26
+        },
+        "firstSeen": 25.25,
+        "lastSeen": 30.861,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          25.25,
+          30.861
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 36.472,
+        "selector": "#sq5_cam > div:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -26.73,
+          "top": 1275.05,
+          "right": 1106.73,
+          "bottom": 1972.97,
+          "width": 1133.46,
+          "height": 697.92
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 52.97
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -26.73,
+          "y": 1275.05,
+          "width": 1133.46,
+          "height": 697.92
+        },
+        "firstSeen": 36.472,
+        "lastSeen": 42.083,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          36.472,
+          42.083
+        ]
+      }
+    ],
+    "duration": 50.5,
+    "samples": [
+      2.806,
+      8.417,
+      14.028,
+      19.639,
+      25.25,
+      30.861,
+      36.472,
+      42.083,
+      47.694
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 12,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      2.806,
+      14.028,
+      25.25,
+      36.472,
+      47.694
+    ],
+    "checked": 20,
+    "passed": 20
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 404
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

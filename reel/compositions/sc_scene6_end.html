@@ -1,0 +1,40 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #FACC15;
+      font-family: "Poppins", "Noto Sans", sans-serif;
+    }
+    .burst {
+      position: absolute;
+      inset: 0;
+      background: repeating-conic-gradient(from 0deg at 540px 760px, #FACC15 0deg 15deg, #F97316 15deg 30deg, #EC4899 30deg 45deg, #38BDF8 45deg 60deg);
+    }
+    .stamp-box {
+      position: absolute; left: 120px; top: 500px; width: 760px;
+      background: #FFFFFF; border: 10px solid #1E293B; border-radius: 36px;
+      padding: 46px 34px; box-shadow: 16px 16px 0 #1E293B; text-align: center; box-sizing: border-box;
+    }
+    .stamp-label { font-size: 38px; font-weight: 900; color: #8B5CF6; margin-bottom: 16px; }
+    .stamp-main { font-size: 64px; font-weight: 900; color: #EF4444; line-height: 1.1; }
+    .stamp-sub { margin-top: 22px; font-size: 36px; font-weight: 800; color: #1E293B; }
+  </style>
+
+  <div id="root" data-composition-id="sc_scene6_end" data-width="1080" data-height="1920">
+    <div class="burst"></div>
+    <div id="sc6-stamp" class="stamp-box clip" data-start="0" data-duration="2.9">
+      <div class="stamp-label">दोस्त का शॉर्टकट</div>
+      <div class="stamp-main">10 मिनट<br/>= 2 घंटे 15 मिनट</div>
+      <div class="stamp-sub">उस ड्राइवर दोस्त को टैग करो 👇</div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#sc6-stamp", { scale: 2.2, rotation: -12, opacity: 0 }, { scale: 1, rotation: -2, opacity: 1, duration: 0.28, ease: "back.out(1.6)" }, 0.05);
+    window.__timelines["sc_scene6_end"] = tl;
+  </script>
+</template>
+

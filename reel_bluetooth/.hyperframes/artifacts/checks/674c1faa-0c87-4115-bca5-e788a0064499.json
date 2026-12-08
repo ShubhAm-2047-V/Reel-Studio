@@ -1,0 +1,548 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "gsap_timeline_set_initial_hide",
+        "severity": "warning",
+        "message": "Initial hidden state for \"#cap_box\" is set via tl.set(...) at position 0 inside the paused timeline. A zero-duration set at 0 does not render while the playhead sits exactly at 0, so frame 0 shows the un-hidden state.",
+        "selector": "#cap_box",
+        "dataAttributes": {},
+        "sourceFile": "E:\\123\\reel_bluetooth\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use gsap.set(...) (immediate, outside the timeline) for initial states, or author the hidden state directly in CSS/attributes."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 6,
+    "infoCount": 5,
+    "findings": [
+      {
+        "selector": "#bt1_title > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 130.53,
+          "y": 279.26,
+          "width": 818.94,
+          "height": 87.65
+        },
+        "time": 3.072,
+        "rect": {
+          "left": 130.53,
+          "top": 279.26,
+          "right": 949.47,
+          "bottom": 366.91,
+          "width": 818.94,
+          "height": 87.65
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "BLUETOOTH = A KING?! 👑",
+        "message": "<div> \"BLUETOOTH = A KING?! 👑\" is outside the safe area: YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.072,
+        "lastSeen": 3.072,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.072
+        ]
+      },
+      {
+        "selector": "#cap_box",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 117.98,
+          "y": 1430,
+          "width": 770.04,
+          "height": 103.16
+        },
+        "time": 3.072,
+        "rect": {
+          "left": 117.98,
+          "top": 1430,
+          "right": 888.02,
+          "bottom": 1533.16,
+          "width": 770.04,
+          "height": 103.16
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Your phone has —but did you know it's named afte",
+        "message": "<div> \"Your phone has —but did you know it's named afte\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.072,
+        "lastSeen": 52.228,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          3.072,
+          9.217,
+          15.361,
+          21.506,
+          27.65,
+          33.794,
+          39.939,
+          46.083,
+          52.228
+        ]
+      },
+      {
+        "selector": "#bt2_title > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 158.3,
+          "y": 258.71,
+          "width": 763.38,
+          "height": 72.29
+        },
+        "time": 15.361,
+        "rect": {
+          "left": 158.3,
+          "top": 258.71,
+          "right": 921.68,
+          "bottom": 331,
+          "width": 763.38,
+          "height": 72.29
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "👑 KING HARALD BLUETOOTH",
+        "message": "<div> \"👑 KING HARALD BLUETOOTH\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 15.361,
+        "lastSeen": 15.361,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          15.361
+        ]
+      },
+      {
+        "selector": "#bt3_title > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 66.59,
+          "y": 285.51,
+          "width": 946.82,
+          "height": 69.01
+        },
+        "time": 21.506,
+        "rect": {
+          "left": 66.59,
+          "top": 285.51,
+          "right": 1013.41,
+          "bottom": 354.52,
+          "width": 946.82,
+          "height": 69.01
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "UNITING REGIONS = UNITING DEVICES!",
+        "message": "<div> \"UNITING REGIONS = UNITING DEVICES!\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 21.506,
+        "lastSeen": 27.65,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          21.506,
+          27.65
+        ]
+      },
+      {
+        "selector": "#bt4_rune > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 363.01,
+          "y": 273.33,
+          "width": 353.98,
+          "height": 47.27
+        },
+        "time": 33.794,
+        "rect": {
+          "left": 363.01,
+          "top": 273.33,
+          "right": 716.99,
+          "bottom": 320.6,
+          "width": 353.98,
+          "height": 47.27
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "OLD NORDIC RUNES",
+        "message": "<div> \"OLD NORDIC RUNES\" is outside the safe area: YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 33.794,
+        "lastSeen": 33.794,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          33.794
+        ]
+      },
+      {
+        "selector": "#bt5_title > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 279.38,
+          "y": 258.16,
+          "width": 521.24,
+          "height": 78.84
+        },
+        "time": 46.083,
+        "rect": {
+          "left": 279.38,
+          "top": 258.16,
+          "right": 800.62,
+          "bottom": 337,
+          "width": 521.24,
+          "height": 78.84
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "📡 RADIO WAVES!",
+        "message": "<div> \"📡 RADIO WAVES!\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 46.083,
+        "lastSeen": 46.083,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          46.083
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 3.072,
+        "selector": "#bt1_cam > div:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -23.44,
+          "top": 1272.58,
+          "right": 1103.44,
+          "bottom": 1966.44,
+          "width": 1126.87,
+          "height": 693.86
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 46.44
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -23.44,
+          "y": 1272.58,
+          "width": 1126.87,
+          "height": 693.86
+        },
+        "firstSeen": 3.072,
+        "lastSeen": 3.072,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.072
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 15.361,
+        "selector": "#bt2_cam > div:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -42.66,
+          "top": 1286.99,
+          "right": 1122.66,
+          "bottom": 2004.53,
+          "width": 1165.32,
+          "height": 717.53
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 42.66,
+          "right": 42.66,
+          "bottom": 84.53
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -42.66,
+          "y": 1286.99,
+          "width": 1165.32,
+          "height": 717.53
+        },
+        "firstSeen": 15.361,
+        "lastSeen": 15.361,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          15.361
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 21.506,
+        "selector": "#bt3_cam > div:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -16.25,
+          "top": 1267.19,
+          "right": 1096.25,
+          "bottom": 1952.21,
+          "width": 1112.51,
+          "height": 685.02
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 32.21
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -16.25,
+          "y": 1267.19,
+          "width": 1112.51,
+          "height": 685.02
+        },
+        "firstSeen": 21.506,
+        "lastSeen": 27.65,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          21.506,
+          27.65
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 33.794,
+        "selector": "#bt4_cam > div:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -27.22,
+          "top": 1275.41,
+          "right": 1107.22,
+          "bottom": 1973.93,
+          "width": 1134.43,
+          "height": 698.52
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 27.22,
+          "right": 27.22,
+          "bottom": 53.93
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -27.22,
+          "y": 1275.41,
+          "width": 1134.43,
+          "height": 698.52
+        },
+        "firstSeen": 33.794,
+        "lastSeen": 33.794,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          33.794
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 46.083,
+        "selector": "#bt5_cam > div:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -43.2,
+          "top": 1287.4,
+          "right": 1123.2,
+          "bottom": 2005.6,
+          "width": 1166.4,
+          "height": 718.2
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 43.2,
+          "right": 43.2,
+          "bottom": 85.6
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -43.2,
+          "y": 1287.4,
+          "width": 1166.4,
+          "height": 718.2
+        },
+        "firstSeen": 46.083,
+        "lastSeen": 46.083,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          46.083
+        ]
+      }
+    ],
+    "duration": 55.3,
+    "samples": [
+      3.072,
+      9.217,
+      15.361,
+      21.506,
+      27.65,
+      33.794,
+      39.939,
+      46.083,
+      52.228
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 11,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      3.072,
+      15.361,
+      27.65,
+      39.939,
+      52.228
+    ],
+    "checked": 21,
+    "passed": 21
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 443
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

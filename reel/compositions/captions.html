@@ -1,0 +1,95 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: visible;
+      pointer-events: none;
+      font-family: "Poppins", "Noto Sans", sans-serif;
+    }
+    .cap-group {
+      position: absolute;
+      left: 120px;
+      top: 1050px;
+      width: 650px;
+      padding: 0 10px;
+      box-sizing: border-box;
+      text-align: center;
+      opacity: 0;
+      visibility: hidden;
+      overflow: visible;
+    }
+    .cap-pill {
+      display: inline-block;
+      padding: 14px 26px;
+      border-radius: 22px;
+      border: 6px solid #1A1A2E;
+      box-shadow: 8px 8px 0 #1A1A2E;
+      font-size: 44px;
+      font-weight: 900;
+      line-height: 1.2;
+      color: #1A1A2E;
+    }
+    .cap-rahul .cap-pill {
+      background: #FFD166;
+    }
+    .cap-kabir .cap-pill {
+      background: #2EC4B6;
+    }
+  </style>
+
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <!-- Line 1 Rahul: 0.25 -> 4.03 -->
+    <div id="c1" class="cap-group cap-rahul clip" data-start="0.25" data-duration="1.95"><span class="cap-pill">अरे भाई, 7:25 हो गए!</span></div>
+    <div id="c2" class="cap-group cap-rahul clip" data-start="2.20" data-duration="1.83"><span class="cap-pill">तू कहाँ है?!</span></div>
+
+    <!-- Line 2 Kabir: 4.35 -> 7.89 -->
+    <div id="c3" class="cap-group cap-kabir clip" data-start="4.35" data-duration="1.65"><span class="cap-pill">अरे टेंशन मत ले!</span></div>
+    <div id="c4" class="cap-group cap-kabir clip" data-start="6.00" data-duration="1.89"><span class="cap-pill">बस निकल ही रहा हूँ!</span></div>
+
+    <!-- Line 3 Rahul: 8.15 -> 11.67 -->
+    <div id="c5" class="cap-group cap-rahul clip" data-start="8.15" data-duration="1.65"><span class="cap-pill">रुक जा… पीछे</span></div>
+    <div id="c6" class="cap-group cap-rahul clip" data-start="9.80" data-duration="1.87"><span class="cap-pill">माइक्रोवेव क्यों बज रहा है?!</span></div>
+
+    <!-- Line 4 Kabir: 11.95 -> 14.72 -->
+    <div id="c7" class="cap-group cap-kabir clip" data-start="11.95" data-duration="1.50"><span class="cap-pill">अरे वो गली का सिग्नल है!</span></div>
+    <div id="c8" class="cap-group cap-kabir clip" data-start="13.45" data-duration="1.27"><span class="cap-pill">स्मार्ट सिटी!</span></div>
+
+    <!-- Line 5 Rahul: 15.05 -> 18.66 -->
+    <div id="c9" class="cap-group cap-rahul clip" data-start="15.05" data-duration="1.75"><span class="cap-pill">भाई पौने आठ बज गए!</span></div>
+    <div id="c10" class="cap-group cap-rahul clip" data-start="16.80" data-duration="1.86"><span class="cap-pill">बोल तू गाड़ी में है!</span></div>
+
+    <!-- Line 6 Kabir: 18.85 -> 23.22 -->
+    <div id="c11" class="cap-group cap-kabir clip" data-start="18.85" data-duration="2.10"><span class="cap-pill">बस मोज़ा ढूँढ लूँ…</span></div>
+    <div id="c12" class="cap-group cap-kabir clip" data-start="20.95" data-duration="2.27"><span class="cap-pill">और 5 मिनट में नहा लूँ!</span></div>
+
+    <!-- Line 7 Rahul: 23.45 -> 26.54 -->
+    <div id="c13" class="cap-group cap-rahul clip" data-start="23.45" data-duration="1.40"><span class="cap-pill">नहाएगा?!</span></div>
+    <div id="c14" class="cap-group cap-rahul clip" data-start="24.85" data-duration="1.69"><span class="cap-pill">45 मिनट से बाहर हूँ!</span></div>
+
+    <!-- Line 8 Kabir: 26.75 -> 29.31 -->
+    <div id="c15" class="cap-group cap-kabir clip" data-start="26.75" data-duration="2.56"><span class="cap-pill">सीढ़ियों में बहुत ट्रैफ़िक है!</span></div>
+
+    <!-- Line 9 Rahul: 30.00 -> 33.90 -->
+    <div id="c16" class="cap-group cap-rahul clip" data-start="30.00" data-duration="1.80"><span class="cap-pill">खिड़की खोल कबीर!</span></div>
+    <div id="c17" class="cap-group cap-rahul clip" data-start="31.80" data-duration="2.10"><span class="cap-pill">तेरी चाय-समोसा दिख रहा है!</span></div>
+
+    <!-- Line 10 Kabir: 34.15 -> 36.45 -->
+    <div id="c18" class="cap-group cap-kabir clip" data-start="34.15" data-duration="2.30"><span class="cap-pill">अच्छा, बस 5 मिनट दे!</span></div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const groups = document.querySelectorAll(".cap-group");
+    groups.forEach((el) => {
+      const start = parseFloat(el.dataset.start);
+      const dur = parseFloat(el.dataset.duration);
+      const end = start + dur;
+      tl.set(el, { visibility: "visible" }, start);
+      tl.fromTo(el, { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(1.6)" }, start);
+      tl.to(el, { opacity: 0, duration: 0.10, ease: "power2.in" }, end - 0.10);
+      tl.set(el, { opacity: 0, visibility: "hidden" }, end);
+    });
+    window.__timelines["captions"] = tl;
+  </script>
+</template>

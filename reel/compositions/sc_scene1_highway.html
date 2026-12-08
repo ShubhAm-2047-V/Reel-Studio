@@ -1,0 +1,122 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: linear-gradient(180deg, #0EA5E9 0%, #38BDF8 38%, #FDE047 68%, #4ADE80 68%, #16A34A 100%);
+      font-family: "Poppins", "Noto Sans", sans-serif;
+    }
+    svg.scene-svg { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+    .hook-banner {
+      position: absolute; left: 120px; top: 295px; width: 740px;
+      background: #EC4899; color: #FFFFFF; border: 6px solid #1E293B; border-radius: 22px;
+      padding: 12px 24px; font-size: 40px; font-weight: 900; text-align: center;
+      box-shadow: 8px 8px 0 #1E293B; box-sizing: border-box;
+    }
+    .gps-pill {
+      position: absolute; left: 130px; top: 405px;
+      background: #22C55E; color: #1E293B; border: 6px solid #1E293B; border-radius: 22px;
+      padding: 10px 26px; font-size: 44px; font-weight: 900; box-shadow: 8px 8px 0 #1E293B;
+    }
+  </style>
+
+  <div id="root" data-composition-id="sc_scene1_highway" data-width="1080" data-height="1920">
+    <svg class="scene-svg" data-layout-allow-overflow viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+      <!-- Rainbow Arc & Rolling Lush Hills -->
+      <path d="M-40 760 Q540 240 1120 760" fill="none" stroke="#F43F5E" stroke-width="22" opacity="0.55"/>
+      <path d="M-20 760 Q540 270 1100 760" fill="none" stroke="#FACC15" stroke-width="22" opacity="0.55"/>
+      <path d="M0 760 Q540 300 1080 760" fill="none" stroke="#38BDF8" stroke-width="22" opacity="0.55"/>
+      <path d="M-10 820 Q260 650 560 790 Q860 640 1090 810 L1090 1180 L-10 1180 Z" fill="#22C55E" stroke="#1E293B" stroke-width="6"/>
+
+      <!-- Drifting Clouds -->
+      <g id="sc1-clouds" fill="#FFFFFF" stroke="#1E293B" stroke-width="5">
+        <path d="M120 510 Q150 470 195 490 Q230 460 270 490 Q305 492 305 522 L120 522 Z"/>
+        <path d="M680 460 Q710 420 755 440 Q790 412 830 440 Q865 442 865 472 L680 472 Z"/>
+      </g>
+
+      <!-- Red Convertible Car Interior (Foreground) -->
+      <g id="sc1-car">
+        <!-- Windshield Frame -->
+        <path d="M40 520 L1040 520 L1080 1380 L0 1380 Z" fill="none" stroke="#EF4444" stroke-width="28"/>
+        <!-- Rearview Mirror -->
+        <rect x="455" y="510" width="170" height="52" rx="14" fill="#1E293B" stroke="#FFFFFF" stroke-width="4"/>
+
+        <!-- ROHAN (Passenger Left — Purple Hoodie + Lime Trim, Holding GPS Phone) -->
+        <g id="sc1-rohan">
+          <path d="M170 865 Q285 835 400 865 Q435 885 430 1020 L415 1190 L155 1190 L140 1020 Q135 885 170 865 Z" fill="#8B5CF6" stroke="#1E293B" stroke-width="7"/>
+          <path d="M220 860 L285 940 L350 860" fill="#A3E635" stroke="#1E293B" stroke-width="6"/>
+          <!-- Right Arm Holding Glowing GPS Phone -->
+          <path d="M385 885 L445 925 L425 970 L372 935 Z" fill="#8B5CF6" stroke="#1E293B" stroke-width="7"/>
+          <path d="M415 955 L445 895 L412 882 L388 935 Z" fill="#E8A87C" stroke="#1E293B" stroke-width="7"/>
+          <rect x="405" y="795" width="66" height="108" rx="14" fill="#1E293B" stroke="#FFFFFF" stroke-width="4"/>
+          <rect x="413" y="807" width="50" height="84" rx="8" fill="#4ADE80"/>
+          <path d="M438 872 L438 825 L455 838" fill="none" stroke="#1E293B" stroke-width="6" stroke-linecap="round"/>
+
+          <!-- Head & Neck -->
+          <rect x="258" y="810" width="54" height="58" rx="16" fill="#E8A87C" stroke="#1E293B" stroke-width="7"/>
+          <circle cx="178" cy="710" r="24" fill="#E8A87C" stroke="#1E293B" stroke-width="7"/>
+          <circle cx="392" cy="710" r="24" fill="#E8A87C" stroke="#1E293B" stroke-width="7"/>
+          <rect x="180" y="580" width="210" height="245" rx="102" fill="#E8A87C" stroke="#1E293B" stroke-width="7"/>
+          <path d="M170 665 Q165 550 245 535 Q285 505 330 532 Q395 548 395 665 Q355 605 285 610 Q215 605 170 665 Z" fill="#1E293B" stroke="#1E293B" stroke-width="7"/>
+          <ellipse cx="248" cy="690" rx="23" ry="26" fill="#FFFFFF" stroke="#1E293B" stroke-width="6"/>
+          <ellipse cx="326" cy="690" rx="23" ry="26" fill="#FFFFFF" stroke="#1E293B" stroke-width="6"/>
+          <circle cx="256" cy="692" r="10" fill="#1E293B"/><circle cx="334" cy="692" r="10" fill="#1E293B"/>
+          <line x1="220" y1="648" x2="274" y2="664" stroke="#1E293B" stroke-width="10" stroke-linecap="round"/>
+          <line x1="354" y1="648" x2="300" y2="664" stroke="#1E293B" stroke-width="10" stroke-linecap="round"/>
+          <g id="sc1-rohan-mouth" transform="translate(285, 770)">
+            <ellipse cx="0" cy="0" rx="30" ry="18" fill="#7F1D1D" stroke="#1E293B" stroke-width="6"/>
+            <path d="M-20 -6 L20 -6 L18 4 L-18 4 Z" fill="#FFFFFF"/>
+          </g>
+        </g>
+
+        <!-- AARAV (Driver Right — Bright Orange Jacket + Cool Sunglasses) -->
+        <g id="sc1-aarav">
+          <path d="M620 865 Q735 835 850 865 Q885 885 880 1020 L865 1190 L605 1190 L590 1020 Q585 885 620 865 Z" fill="#F97316" stroke="#1E293B" stroke-width="7"/>
+          <path d="M675 860 L735 940 L795 860" fill="#FACC15" stroke="#1E293B" stroke-width="6"/>
+          <!-- Steering Wheel -->
+          <circle cx="735" cy="1120" r="115" fill="none" stroke="#1E293B" stroke-width="28"/>
+          <circle cx="735" cy="1120" r="115" fill="none" stroke="#475569" stroke-width="14"/>
+
+          <!-- Head & Neck -->
+          <rect x="708" y="810" width="54" height="58" rx="16" fill="#FAD6BF" stroke="#1E293B" stroke-width="7"/>
+          <circle cx="628" cy="710" r="24" fill="#FAD6BF" stroke="#1E293B" stroke-width="7"/>
+          <circle cx="842" cy="710" r="24" fill="#FAD6BF" stroke="#1E293B" stroke-width="7"/>
+          <rect x="630" y="580" width="210" height="245" rx="102" fill="#FAD6BF" stroke="#1E293B" stroke-width="7"/>
+          <path d="M618 660 Q610 530 695 510 L735 475 L775 512 Q855 530 848 660 Q805 600 735 605 Q665 600 618 660 Z" fill="#0F172A" stroke="#1E293B" stroke-width="7"/>
+          <!-- Cool Sunglasses -->
+          <rect x="646" y="662" width="76" height="44" rx="12" fill="#1E293B" stroke="#FACC15" stroke-width="5"/>
+          <rect x="748" y="662" width="76" height="44" rx="12" fill="#1E293B" stroke="#FACC15" stroke-width="5"/>
+          <line x1="722" y1="680" x2="748" y2="680" stroke="#FACC15" stroke-width="6"/>
+          <!-- Smug Grin -->
+          <path d="M700 765 Q735 790 775 760" fill="none" stroke="#1E293B" stroke-width="8" stroke-linecap="round"/>
+        </g>
+
+        <!-- Dashboard -->
+        <rect x="-10" y="1140" width="1100" height="790" fill="#1E293B" stroke="#0F172A" stroke-width="8"/>
+        <rect x="595" y="1180" width="280" height="80" rx="20" fill="#334155" stroke="#38BDF8" stroke-width="5"/>
+      </g>
+    </svg>
+
+    <div id="sc1-hook" class="hook-banner clip" data-start="0" data-duration="3.9">दोस्त का 'शॉर्टकट' = मुसीबत</div>
+    <div id="sc1-gps" class="gps-pill clip" data-start="0.05" data-duration="3.85">GPS: 10 MIN</div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#sc1-clouds", { x: 0 }, { x: 100, duration: 3.9, ease: "none" }, 0);
+    tl.fromTo("#sc1-hook", { scale: 0.85 }, { scale: 1, duration: 0.28, ease: "back.out(1.7)" }, 0.02);
+    tl.fromTo("#sc1-gps", { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(1.7)" }, 0.1);
+    // Gentle car bounce
+    [0.2, 0.8, 1.4, 2.0, 2.6, 3.2].forEach((t) => {
+      tl.to("#sc1-car", { y: -6, duration: 0.25 }, t);
+      tl.to("#sc1-car", { y: 0, duration: 0.25 }, t + 0.25);
+    });
+    // Rohan lip-sync (0.25 -> 3.66)
+    [0.25, 0.45, 0.65, 0.85, 1.05, 1.25, 1.45, 1.65, 1.85, 2.05, 2.25, 2.45, 2.65, 2.85, 3.05, 3.25, 3.45].forEach((t, i) => {
+      tl.to("#sc1-rohan-mouth", { scaleY: i % 2 === 0 ? 1.2 : 0.35, duration: 0.14 }, t);
+    });
+    window.__timelines["sc_scene1_highway"] = tl;
+  </script>
+</template>
+

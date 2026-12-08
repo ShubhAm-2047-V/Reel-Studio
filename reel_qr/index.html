@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>The Secret Hidden Inside QR Codes - Story oFF Secret</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: #020617;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    #stage {
+      position: relative;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: #020617;
+    }
+    .scene-svg {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      visibility: hidden;
+      opacity: 0;
+    }
+    #cap_box {
+      position: absolute;
+      left: 72px;
+      right: 72px;
+      top: 1415px;
+      padding: 20px 28px;
+      border-radius: 22px;
+      background: rgba(10, 15, 32, 0.84);
+      border: 2px solid rgba(56, 189, 248, 0.45);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+      text-align: center;
+      pointer-events: none;
+      opacity: 0;
+      z-index: 50;
+    }
+    #cap_txt {
+      color: #f8fafc;
+      font-size: 36px;
+      font-weight: 800;
+      line-height: 1.28;
+      letter-spacing: -0.01em;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+    }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+</head>
+<body>
+  <div id="stage" data-composition-id="qr_code_secret" data-width="1080" data-height="1920" data-start="0" data-duration="62.20">
+    <div id="sc1_hook" class="scene-svg"></div>
+    <div id="sc2_modules" class="scene-svg"></div>
+    <div id="sc3_finders" class="scene-svg"></div>
+    <svg id="sc4_decode" class="scene-svg" viewBox="0 0 1080 1920"></svg>
+    <svg id="sc5_repair" class="scene-svg" viewBox="0 0 1080 1920"></svg>
+    <svg id="sc6_ending" class="scene-svg" viewBox="0 0 1080 1920"></svg>
+
+    <div id="cap_box"><div id="cap_txt"></div></div>
+
+    <!-- Voiceover Audio -->
+    <audio id="vo_1" src="assets/voice/v01_q_s1.wav" data-start="0.10" preload="auto"></audio>
+    <audio id="vo_2" src="assets/voice/v02_e_s1.wav" data-start="5.65" preload="auto"></audio>
+    <audio id="vo_3" src="assets/voice/v03_q_s2.wav" data-start="11.05" preload="auto"></audio>
+    <audio id="vo_4" src="assets/voice/v04_e_s2.wav" data-start="14.50" preload="auto"></audio>
+    <audio id="vo_5" src="assets/voice/v05_q_s3.wav" data-start="20.25" preload="auto"></audio>
+    <audio id="vo_6" src="assets/voice/v06_e_s3.wav" data-start="24.45" preload="auto"></audio>
+    <audio id="vo_7" src="assets/voice/v07_q_s4.wav" data-start="30.45" preload="auto"></audio>
+    <audio id="vo_8" src="assets/voice/v08_e_s4.wav" data-start="32.90" preload="auto"></audio>
+    <audio id="vo_9" src="assets/voice/v09_e_s5.wav" data-start="40.95" preload="auto"></audio>
+    <audio id="vo_10" src="assets/voice/v10_q_s5.wav" data-start="49.20" preload="auto"></audio>
+    <audio id="vo_11" src="assets/voice/v11_q_s6.wav" data-start="53.35" preload="auto"></audio>
+    <audio id="vo_12" src="assets/voice/v12_e_s6.wav" data-start="57.10" preload="auto"></audio>
+
+    <!-- SFX -->
+    <audio id="sfx_scan" src="assets/sfx/click.mp3" data-start="1.00" preload="auto"></audio>
+    <audio id="sfx_whoosh" src="assets/sfx/whoosh.mp3" data-start="10.85" preload="auto"></audio>
+    <audio id="sfx_pop" src="assets/sfx/pop.mp3" data-start="25.00" preload="auto"></audio>
+    <audio id="sfx_chime" src="assets/sfx/chime.mp3" data-start="57.00" preload="auto"></audio>
+  </div>
+
+  <script src="assets/js/lip_sync_data.js"></script>
+  <script src="assets/js/qr_lib.js"></script>
+  <script src="assets/js/sc1_hook.js"></script>
+  <script src="assets/js/sc2_modules.js"></script>
+  <script src="assets/js/sc3_finders.js"></script>
+  <script src="assets/js/sc4_decode.js"></script>
+  <script src="assets/js/sc5_repair.js"></script>
+  <script src="assets/js/sc6_ending.js"></script>
+  <script src="assets/js/captions_track.js"></script>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      var master = gsap.timeline({ paused: true });
+      var sc1El = document.getElementById("sc1_hook");
+      var sc2El = document.getElementById("sc2_modules");
+      var sc3El = document.getElementById("sc3_finders");
+
+      var tl1 = registerQrSc1(sc1El) || window.__timelines["sc1_hook"];
+      tl1.set(sc1El, { autoAlpha: 1 }, 0);
+      tl1.set(sc1El, { autoAlpha: 0 }, 10.90);
+      master.add(tl1.paused(false), 0.00);
+
+      var tl2 = registerQrSc2(sc2El) || window.__timelines["sc2_modules"];
+      tl2.set(sc2El, { autoAlpha: 1 }, 0);
+      tl2.set(sc2El, { autoAlpha: 0 }, 9.20);
+      master.add(tl2.paused(false), 10.90);
+
+      var tl3 = registerQrSc3(sc3El) || window.__timelines["sc3_finders"];
+      tl3.set(sc3El, { autoAlpha: 1 }, 0);
+      tl3.set(sc3El, { autoAlpha: 0 }, 10.20);
+      master.add(tl3.paused(false), 20.10);
+
+      registerQrSc4(master, TouchLib, 30.30);
+      registerQrSc5(master, TouchLib, 40.80);
+      registerQrSc6(master, TouchLib, 53.20);
+      registerQrCaptions(master);
+
+      window.__timelines["qr_code_secret"] = master;
+      window.__hf = {
+        duration: 62.20,
+        seek: function (t) {
+          master.seek(t, false);
+        }
+      };
+    })();
+  </script>
+</body>
+</html>

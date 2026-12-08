@@ -1,0 +1,302 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "gsap_timeline_set_initial_hide",
+        "severity": "warning",
+        "message": "Initial hidden state for \"#cap_box\" is set via tl.set(...) at position 0 inside the paused timeline. A zero-duration set at 0 does not render while the playhead sits exactly at 0, so frame 0 shows the un-hidden state.",
+        "selector": "#cap_box",
+        "dataAttributes": {},
+        "sourceFile": "E:\\123\\reel_doorway\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use gsap.set(...) (immediate, outside the timeline) for initial states, or author the hidden state directly in CSS/attributes."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 1,
+    "findings": [
+      {
+        "selector": "#cap_box",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 180.84,
+          "y": 1431,
+          "width": 644.32,
+          "height": 104.3
+        },
+        "time": 2.567,
+        "rect": {
+          "left": 180.84,
+          "top": 1431,
+          "right": 825.16,
+          "bottom": 1535.3,
+          "width": 644.32,
+          "height": 104.3
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "कमरे में जाते ही कि वहाँ आए किसलिए थे? भूल जाते ",
+        "message": "<div> \"कमरे में जाते ही कि वहाँ आए किसलिए थे? भूल जाते \" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.567,
+        "lastSeen": 38.5,
+        "occurrences": 8,
+        "heldMs": 0,
+        "times": [
+          2.567,
+          7.7,
+          12.833,
+          17.967,
+          23.1,
+          28.233,
+          33.367,
+          38.5
+        ]
+      },
+      {
+        "selector": "#d4_flow > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 179.5,
+          "y": 306.62,
+          "width": 720.99,
+          "height": 61.04
+        },
+        "time": 17.967,
+        "rect": {
+          "left": 179.5,
+          "top": 306.62,
+          "right": 900.49,
+          "bottom": 367.66,
+          "width": 720.99,
+          "height": 61.04
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "🧠 OLD TASK NEW ROOM ➔ 🚪 ➔",
+        "message": "<div> \"🧠 OLD TASK NEW ROOM ➔ 🚪 ➔\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.967,
+        "lastSeen": 28.233,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          17.967,
+          23.1,
+          28.233
+        ]
+      },
+      {
+        "selector": "#d6_wrap > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 129.17,
+          "y": 774,
+          "width": 821.64,
+          "height": 110
+        },
+        "time": 43.633,
+        "rect": {
+          "left": 129.17,
+          "top": 774,
+          "right": 950.81,
+          "bottom": 884,
+          "width": 821.64,
+          "height": 110
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ऐसे ही दिमाग घुमा देने वाले फैक्ट्स के लिए Follo",
+        "message": "<div> \"ऐसे ही दिमाग घुमा देने वाले फैक्ट्स के लिए Follo\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 43.633,
+        "lastSeen": 43.633,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          43.633
+        ]
+      },
+      {
+        "selector": "#d6_wrap > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 231.56,
+          "y": 911,
+          "width": 616.88,
+          "height": 104
+        },
+        "time": 43.633,
+        "rect": {
+          "left": 231.56,
+          "top": 911,
+          "right": 848.44,
+          "bottom": 1015,
+          "width": 616.88,
+          "height": 104
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Story oFF Secret",
+        "message": "<div> \"Story oFF Secret\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 43.633,
+        "lastSeen": 43.633,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          43.633
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 23.1,
+        "selector": "#d4_cam > div:nth-of-type(2)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -20.41,
+          "top": 1270.31,
+          "right": 1100.41,
+          "bottom": 1960.45,
+          "width": 1120.82,
+          "height": 690.14
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 40.45
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -20.41,
+          "y": 1270.31,
+          "width": 1120.82,
+          "height": 690.14
+        },
+        "firstSeen": 23.1,
+        "lastSeen": 28.233,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          23.1,
+          28.233
+        ]
+      }
+    ],
+    "duration": 46.2,
+    "samples": [
+      2.567,
+      7.7,
+      12.833,
+      17.967,
+      23.1,
+      28.233,
+      33.367,
+      38.5,
+      43.633
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 5,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      2.567,
+      12.833,
+      23.1,
+      33.367,
+      43.633
+    ],
+    "checked": 18,
+    "passed": 18
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 370
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

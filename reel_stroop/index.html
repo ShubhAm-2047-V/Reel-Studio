@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="hi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800&family=Noto+Sans+Devanagari:wght@700;800;900&family=Poppins:wght@700;800;900&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="assets/js/lip_sync_data.js"></script>
+    <script src="assets/js/stroop_lib.js"></script>
+    <script src="assets/js/sc1_hook.js"></script>
+    <script src="assets/js/sc2_rule.js"></script>
+    <script src="assets/js/sc3_challenge.js"></script>
+    <script src="assets/js/sc4_reveal.js"></script>
+    <script src="assets/js/sc5_ending.js"></script>
+    <script src="assets/js/sc6_final.js"></script>
+    <script src="assets/js/captions_track.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #0E5A58;
+        font-family: 'Poppins', 'Noto Sans Devanagari', sans-serif;
+      }
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+      }
+      .clip {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="44.50"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div id="sc1_hook"       class="clip" data-composition-id="sc1_hook"       data-start="0.00"  data-duration="5.10"  data-track-index="1" data-track-kind="graphics"></div>
+      <div id="sc2_rule"       class="clip" data-composition-id="sc2_rule"       data-start="5.10"  data-duration="4.80"  data-track-index="1" data-track-kind="graphics"></div>
+      <div id="sc3_challenge"  class="clip" data-composition-id="sc3_challenge"  data-start="9.90"  data-duration="8.70"  data-track-index="1" data-track-kind="graphics"></div>
+      <div id="sc4_reveal"     class="clip" data-composition-id="sc4_reveal"     data-start="18.60" data-duration="11.20" data-track-index="1" data-track-kind="graphics"></div>
+      <div id="sc5_ending"     class="clip" data-composition-id="sc5_ending"     data-start="29.80" data-duration="10.20" data-track-index="1" data-track-kind="graphics"></div>
+      <div id="sc6_final"      class="clip" data-composition-id="sc6_final"      data-start="40.00" data-duration="4.50"  data-track-index="1" data-track-kind="graphics"></div>
+      <div id="captions_track" class="clip" data-composition-id="captions_track" data-start="0.00"  data-duration="44.50" data-track-index="2" data-track-kind="captions"></div>
+
+      <audio id="vo_1" src="assets/voice/v01_c1_hook.wav" data-start="0.10"  data-duration="4.93"  data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_2" src="assets/voice/v02_c1_rule.wav" data-start="5.20"  data-duration="4.61"  data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_3" src="assets/voice/v03_c1_chal.wav" data-start="15.80" data-duration="2.58"  data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_4" src="assets/voice/v04_c1_rev.wav"  data-start="18.65" data-duration="11.01" data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_5" src="assets/voice/v05_c2_ask.wav"  data-start="29.95" data-duration="2.09"  data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_6" src="assets/voice/v06_c1_cta.wav"  data-start="32.25" data-duration="4.84"  data-track-index="3" data-has-audio="true"></audio>
+      <audio id="vo_7" src="assets/voice/v07_c2_lol.wav"  data-start="37.25" data-duration="2.51"  data-track-index="3" data-has-audio="true"></audio>
+
+      <audio id="sfx_w1"  src="assets/sfx/pop.mp3"     data-start="10.20" data-duration="0.35" data-track-index="4" data-has-audio="true" data-volume="0.45"></audio>
+      <audio id="sfx_w2"  src="assets/sfx/pop.mp3"     data-start="12.10" data-duration="0.35" data-track-index="4" data-has-audio="true" data-volume="0.45"></audio>
+      <audio id="sfx_w3"  src="assets/sfx/pop.mp3"     data-start="14.00" data-duration="0.35" data-track-index="4" data-has-audio="true" data-volume="0.45"></audio>
+      <audio id="sfx_rev" src="assets/sfx/chime.mp3"   data-start="18.60" data-duration="0.90" data-track-index="4" data-has-audio="true" data-volume="0.40"></audio>
+      <audio id="sfx_cta" src="assets/sfx/sparkle.mp3" data-start="40.00" data-duration="0.90" data-track-index="4" data-has-audio="true" data-volume="0.45"></audio>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      registerStroopSc1(document.getElementById("sc1_hook"));
+      registerStroopSc2(document.getElementById("sc2_rule"));
+      registerStroopSc3(document.getElementById("sc3_challenge"));
+      registerStroopSc4(document.getElementById("sc4_reveal"));
+      registerStroopSc5(document.getElementById("sc5_ending"));
+      registerStroopSc6(document.getElementById("sc6_final"));
+      registerStroopCaptions(document.getElementById("captions_track"));
+    </script>
+  </body>
+</html>
+
